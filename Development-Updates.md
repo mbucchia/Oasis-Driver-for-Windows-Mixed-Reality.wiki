@@ -70,7 +70,7 @@ The driver shown in the teaser video was a "minimum viable product" to produce t
 
 - Added support for HP Reverb G2 physical IPD slider.
 - Added support for HP Reverb G2 Omnicept eye tracking, exposed via OpenXR. Compatible with foveated rendering in applications such as Microsoft Flight Simulator 2024 or Digital Combat Simulator (with [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki)).
-- Created a ["headset and controller unlocking" procedure](../Procedure-to-unlock-headset-and-controllers-for-Oasis) to make your devices compatible with Oasis.
+- Created a [[Procedure to unlock headset and controllers for Oasis]] to make your devices compatible with Oasis.
 - Registered with Steam and created a Steam product page for the release of Oasis. Currently pending Valve's approval.
 
   ![Steam product page](https://github.com/user-attachments/assets/9b0da4c3-4617-4651-a6c8-037448cec4be)<br>
