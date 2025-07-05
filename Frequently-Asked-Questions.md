@@ -78,3 +78,9 @@ You _can_ use OpenComposite, however the main selling point of it is to bypass S
 ### <u>Will it be open source?</u>
 
 No.
+
+### <u>Tell me more about "Oasis"</u>
+
+It is a brand of soft drinks that you can purchase in Europe and that I consistently enjoyed while growing up in France. It is truly fantastic, with my favorite flavor being the "Tropical" one. I miss it, now that I live outside of France.
+
+![image](https://github.com/user-attachments/assets/bcaea347-ab80-454a-b3dd-a7aaa85b67c6)
