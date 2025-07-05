@@ -20,6 +20,12 @@ Yes.
 
 **However this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
 
+### <u>Which headset can I use?</u>
+
+It _should_ work with any Windows Mixed Reality headset, which are [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).
+
+I have personally tested with the Acer AH101, HP Reverb G1 and HP Reverb G2. I have tested all 3 variants of motion controllers, the original controller, the Samsung controller, and the HP Reverb G2 controller.
+
 ### <u>Does it work with NVIDIA graphics cards?</u>
 
 Yes.
