@@ -4,7 +4,7 @@ No. It will be released when it is ready, which will likely be _no earlier than_
 
 ### <u>Where will I get it?</u>
 
-On the [Steam store page](https://store.steampowered.com/app/3824490/) (**Currently not publicly accessible**)
+On the [Steam store page](https://store.steampowered.com/app/3824490/) (**Currently not publicly accessible**).
 
 ### <u>Will it be free of charge?</u>
 
@@ -54,7 +54,7 @@ No.
 - Motion Controller 6DoF tracking.
 - Motion Controller buttons & haptics. Touch controller emulation for compatibility.
 - Motion Controller battery state.
-- Rendering with Hidden Area Mesh (this is the black "mask" that hide pixels not visibly due to optics, it helps with performance).
+- Rendering with Hidden Area Mesh (this is the black "mask" that hides pixels not visible due to optics, it helps with performance).
 - Display at 90 Hz or 60 Hz.
 - Running OpenVR and OpenXR applications.
 - All SteamVR base features: overriding resolution, remapping controller buttons, motion smoothing, SteamVR overlay apps...
@@ -73,7 +73,7 @@ No.
 
 Yes and No.
 
-You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but is is **HIGHLY NOT RECOMMENDED**.
+You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but is is **HIGHLY NOT RECOMMENDED** and you will not receive technical support in that configuration.
 
 ### <u>Will it be open source?</u>
 
