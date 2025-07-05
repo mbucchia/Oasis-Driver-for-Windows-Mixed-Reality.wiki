@@ -33,3 +33,7 @@ Restricted to Nvidia GPUs due to the way Valve/SteamVR interfaces to the GPU dri
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
 - No "flashlight" passthrough.
+
+# July 7th, 2025 - Progress update
+
+_Coming up_
