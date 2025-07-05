@@ -1,38 +1,44 @@
-### Is it released yet?
+### <u>Is it released yet?</u>
 
 No. It will be released when it is ready, which will likely be _no earlier than_ Fall 2025 (hint: "Fall" starts in September).
 
-### Where will I get it?
+### <u>Where will I get it?</u>
 
 On the [Steam store page](https://store.steampowered.com/app/3824490/) (**Currently not publicly accessible**)
 
-### Will it be free of charge?
+### <u>Will it be free of charge?</u>
 
 Yes.
 
-### Does it work with Windows 11 24H2 and above?
-
-Yes, that's the whole point of it!
-
-### Does it work with Windows 10 or versions of Windows 11 older than 24H2?
-
-Yes, **however this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
-
-### Does it work with NVIDIA graphics cards?
+### <u>Does it work with Windows 11 24H2 and above?</u>
 
 Yes.
 
-### Does it work with AMD graphics cards?
+### <u>Does it work with Windows 10 or versions of Windows 11 older than 24H2?</u>
 
-No. AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the headset for output.
+Yes.
+
+**However this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
+
+### <u>Does it work with NVIDIA graphics cards?</u>
+
+Yes.
+
+### <u>Does it work with AMD graphics cards?</u>
+
+No.
+
+AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the headset for output.
 This is not anything I can fix myself.
 
-### Does it work with Intel graphics cards?
+### <u>Does it work with Intel graphics cards?</u>
 
-No. SteamVR does not have low-level access to Intel "Direct Mode".
+No.
+
+SteamVR does not have low-level access to Intel "Direct Mode".
 This is not anything I can fix myself.
 
-### Do I need to install anything else?
+### <u>Do I need to install anything else?</u>
 
 No.
 
@@ -40,7 +46,7 @@ No.
 - Windows Mixed Reality for SteamVR (Steam store) **is not needed** and will not do anything.
 - OpenXR for Windows Mixed Reality (Microsoft store) **is not needed** and will not do anything.
 
-### What is supported?
+### <u>What is supported?</u>
 
 - Headset 6DoF tracking (this means both "looking around" aka 3DoF _and_ walking around aka the other 4,5,6DoF).
 - Motion Controller 6DoF tracking.
@@ -55,12 +61,12 @@ No.
 - IPD slider (_HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
 
-### What is not supported (compared to the original Windows Mixed Reality product)?
+### <u>What is not supported (compared to the original Windows Mixed Reality product)?</u>
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
 - No "flashlight" passthrough.
 
-### Will it be open source?
+### <u>Will it be open source?</u>
 
 No.
