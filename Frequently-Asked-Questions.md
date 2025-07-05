@@ -29,14 +29,16 @@ Yes.
 No.
 
 AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the headset for output.
-This is not anything I can fix myself.
+
+**This is not anything I can fix myself.**
 
 ### <u>Does it work with Intel graphics cards?</u>
 
 No.
 
 SteamVR does not have low-level access to Intel "Direct Mode".
-This is not anything I can fix myself.
+
+**This is not anything I can fix myself.**
 
 ### <u>Do I need to install anything else?</u>
 
@@ -66,6 +68,12 @@ No.
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
 - No "flashlight" passthrough.
+
+### <u>Can I use "OpenComposite" with it?</u>
+
+Yes and No.
+
+You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but is is **HIGHLY NOT RECOMMENDED**.
 
 ### <u>Will it be open source?</u>
 
