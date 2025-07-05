@@ -23,7 +23,7 @@ Restricted to Nvidia GPUs due to the way Valve/SteamVR interfaces to the GPU dri
 - All SteamVR base features: overriding resolution, remapping controller buttons, motion smoothing, SteamVR overlay apps...
 - Color gain/brightness settings.
 - FOV Tangents.
-- IPD slider (_HP Reverb G2 only_).
+- IPD slider (_HP Reverb G2 and Samsung Odyssey only_).
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
 
 **Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.**
@@ -68,7 +68,7 @@ The driver shown in the teaser video was a "minimum viable product" to produce t
   ![Settings tab for Oasis](https://github.com/user-attachments/assets/f870b543-540a-4931-9014-825f712d17df)<br>
   _The new settings tab in SteamVR, offering useful customization options for the driver._
 
-- Added support for HP Reverb G2 physical IPD slider.
+- Added support for HP Reverb G2 and Samsung Odyssey physical IPD slider.
 - Added support for HP Reverb G2 Omnicept eye tracking, exposed via OpenXR. Compatible with foveated rendering in applications such as Microsoft Flight Simulator 2024 or Digital Combat Simulator (with [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki)).
 - Created a [[Procedure to unlock headset and controllers for Oasis]] to make your devices compatible with Oasis.
 - Registered with Steam and created a Steam product page for the release of Oasis. Currently pending Valve's approval.
