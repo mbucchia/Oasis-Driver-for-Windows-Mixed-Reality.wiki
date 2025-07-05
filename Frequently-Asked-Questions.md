@@ -20,6 +20,10 @@ Yes.
 
 **However this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
 
+### <u>Does it work with Linux and derivatives?</u>
+
+No.
+
 ### <u>Which headset can I use?</u>
 
 It _should_ work with any Windows Mixed Reality headset, which are [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).
