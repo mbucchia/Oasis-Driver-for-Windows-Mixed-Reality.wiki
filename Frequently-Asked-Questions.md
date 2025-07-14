@@ -70,7 +70,7 @@ No.
 - All SteamVR base features: overriding resolution, remapping controller buttons, motion smoothing, SteamVR overlay apps...
 - Color gain/brightness settings.
 - FOV Tangents (this option allows you to reduce FOV in order to gain performance).
-- IPD slider (_HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
+- IPD slider (_Samsung Odyssey and HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
 
 ### <u>What is not supported (compared to the original Windows Mixed Reality product)?</u>
