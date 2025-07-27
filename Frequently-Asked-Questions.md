@@ -72,12 +72,20 @@ No.
 - FOV Tangents (this option allows you to reduce FOV in order to gain performance).
 - IPD slider (_Samsung Odyssey and HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
+- Some sort of camera passthrough (TBA - this feature will be improved after launch)
 
 ### <u>What is not supported (compared to the original Windows Mixed Reality product)?</u>
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
-- No "flashlight" passthrough.
+
+### <u>Can it run applications outside of Steam?</u>
+
+Yes.
+
+Steam is just a storefront, and it is possible to run applications through SteamVR even if the application was not purchased on Steam, as long as the application uses OpenVR or OpenXR.
+
+Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
 
 ### <u>Can I use "OpenComposite" with it?</u>
 
