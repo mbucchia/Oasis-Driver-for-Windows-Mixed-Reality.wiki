@@ -85,6 +85,11 @@ Yes.
 
 Steam is just a storefront, and it is possible to run applications through SteamVR even if the application was not purchased on Steam, as long as the application uses OpenVR or OpenXR.
 
+Some common examples:
+- Microsoft Flight Simulator bought on Microsoft Store uses OpenXR;
+- Digital Combat Simulator "Standalone" edition uses OpenVR or OpenXR;
+- X-Plane 11 uses OpenVR and X-Plane 12 uses OpenXR...
+
 Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
 
 ### <u>Can I use "OpenComposite" with it?</u>
