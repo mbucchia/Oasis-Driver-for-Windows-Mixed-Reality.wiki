@@ -78,6 +78,7 @@ No.
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
+- No advanced drawing of room boundaries. Instead, use SteamVR "chaperone" (fixed shape).
 
 ### <u>Can it run applications outside of Steam?</u>
 
