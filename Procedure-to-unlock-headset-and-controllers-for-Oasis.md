@@ -8,11 +8,15 @@ This procedure is necessary in order to make your headset and motion controllers
 
 1) Exit SteamVR completely.
 
-2) Run the `unlock_wmr.exe` application **as Administrator** (Right click -> Run as administrator)
-  ![image](https://github.com/user-attachments/assets/9b58c455-c075-4816-b373-63259ae730b9)
+2) In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch.
+  ![image](https://github.com/user-attachments/assets/f7b10779-e90a-4443-9e31-9142d81d3663)<br>
+  **When prompted, accept for the program to make changes to your device.**
 
-3) When prompted, disconnect the headset from the USB port, and reconnect it. You do not need to disconnect the HDMI/DisplayPort cable. Press OK to proceed further
-  ![image](https://github.com/user-attachments/assets/b5d0f4b3-da8e-4ab5-8729-ac61f9b93c55)
+3) When prompted, disconnect the headset from the USB port, and reconnect it. You do not need to disconnect the HDMI/DisplayPort cable. Press OK to proceed further.
+  ![image](https://github.com/user-attachments/assets/03e411cc-c097-460c-a2d9-ee85e0e74583)
 
-4) You are done!
-  ![image](https://github.com/user-attachments/assets/44eaf1e4-2aaf-4cfe-9edc-8dbd4756c752)
+4) If/when prompted, turn off your controllers, and turn them back on. Press OK to proceed further.
+  ![image](https://github.com/user-attachments/assets/31fd1c56-a8ec-43f4-b709-7d25060eac9d)
+
+5) You are done!
+  ![image](https://github.com/user-attachments/assets/c3e79156-1d7b-411f-8652-3fdd3957a699)
