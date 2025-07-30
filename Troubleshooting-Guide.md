@@ -2,7 +2,7 @@
 
 **GO THROUGH ALL THESE STEPS BEFORE SEEKING SUPPORT.**
 
-- **My headset is a Windows Mixed Reality headset [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).**. Oasis does not work on non-WMR headsets.
+- **My headset is a Windows Mixed Reality headset [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).** Oasis does not work on non-WMR headsets.
 - <u>**My computer is equipped with an Nvidia graphics card.** Oasis does not support other graphics cards.</u>
 - **My computer runs the latest Windows 11.** Developer does not provide support for non-current versions of Windows.
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
