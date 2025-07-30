@@ -42,6 +42,16 @@ AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the heads
 
 **This is not anything I can fix myself.**
 
+### <u>I have an AMD graphics cards, why are you doing this to me?</u>
+
+**I am not doing anything to you - AMD is.**
+
+- AMD does not allow EDID overrides, a limitation of their driver that has been documented by many users since 2020 (here's [an example](https://community.amd.com/t5/pc-drivers-software/bug-edid-override-is-unused-with-mst/m-p/457537)).
+- AMD's Direct-to-Display LiquidVR - the tools used by Valve to open your headset's display for SteamVR native drivers - has been dead technology for over 7 years. AMD was never serious about supporting it, and they have no developers maintaining it and no proper tech support for it.
+- AMD has had a version of my Oasis driver since 6/30/2025, and they elected to not look into it.
+
+**I have provided AMD with all the technical details that they need in order to make Oasis work on AMD graphics card.** It is their choice to not support this project and to not support their VR customers who have bought their graphics card. Redirect your complaints to them.
+
 ### <u>Does it work with Intel graphics cards?</u>
 
 No.
