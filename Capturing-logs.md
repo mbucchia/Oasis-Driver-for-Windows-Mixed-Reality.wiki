@@ -14,6 +14,22 @@ In the dialog that appears, click "Save to File".
 
 # Capturing Advanced Traces
 
+Exit your application and/or SteamVR before beginning.
+
 In the Steam Library, go to "Oasis Driver for Windows Mixed Reality", then right-click on the application name in the left pane and click "Manage" then "Browse local files". A Windows File Explorer will open. Navigate to the "Tracing" subfolder.
 
 ![image](https://github.com/user-attachments/assets/89f321b3-c4d9-436e-8bec-4c3e88c985dd)
+
+In the subfolder, right-click on "Capture-ETL" and select "Run as Administrator".
+
+![image](https://github.com/user-attachments/assets/c9564c21-0e96-45bc-b647-192b9cf30ef9)
+
+Click Yes on the prompt asking permission to make changes to your device. A new window will open. **DO NOT CLOSE THIS WINDOW WITH THE X SIGN IN THE TOP RIGHT CORNER.**
+
+![image](https://github.com/user-attachments/assets/70c84dad-501f-4868-a68e-999a1dfa983c)
+
+With this window left opened, you may now reproduce your issue.
+
+When done, go back to this window, and press any key to terminate collection of logs. **DO NOT CLOSE THIS WINDOW WITH THE X SIGN IN THE TOP RIGHT CORNER.**
+
+A file named `DriverTracing.etl` was created in the "Tracing" subfolder.
