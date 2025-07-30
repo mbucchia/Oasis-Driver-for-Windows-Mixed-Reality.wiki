@@ -10,6 +10,6 @@ If you are here, then you are most likely looking for one of the following thing
 - You are having issues and need to run through the [[Troubleshooting Guide]].
 - You are looking for answers to the [[Frequently Asked Questions]].
 <br><br><br>
-- <u>You have exhausted all of the resources above</u>, and you are [filing a bug](../../issues).
+- <u>You have exhausted all of the resources above</u>, and you are [filing a bug](../issues).
   - Most issues are user errors or misconfigurations and not actual bugs. Use the resources above to resolve these issues.
   - Really, please, do not waste my time by skipping the documentation and [[Troubleshooting Guide]]. The answer you are looking for is likely already there.
