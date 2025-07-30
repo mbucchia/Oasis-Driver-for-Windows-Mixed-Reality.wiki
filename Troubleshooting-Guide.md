@@ -1,12 +1,31 @@
 # Checklist before beginning
 
-GO THROUGH ALL THESE STEPS BEFORE SEEKING SUPPORT.
+**GO THROUGH ALL THESE STEPS BEFORE SEEKING SUPPORT.**
 
 - **My headset is a Windows Mixed Reality headset [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).**. Oasis does not work on non-WMR headsets.
-- **My computer is equipped with an Nvidia graphics card.** Oasis does not support other graphics cards.
+- <u>**My computer is equipped with an Nvidia graphics card.** Oasis does not support other graphics cards.</u>
 - **My computer runs the latest Windows 11.** Developer does not provide support for non-current versions of Windows.
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
 - **The "Oasis Driver for Windows Mixed Reality" application in Steam is up-to-date.** Developer does not provide support for older versions of the application.
 - **SteamVR is up-to-date.** If running the SteamVR Beta, please opt-out of the Beta and try with the stable version.
 - **I have (re)run the [[Procedure to unlock headset and controllers for Oasis]]**. Always try re-running the unlock procedure in case of issues.
 - **I have restarted the computer**. This solves the majority of problems.
+
+# Making sure the Oasis driver is enabled
+
+Following certain types of crashes, SteamVR may disable drivers in order to ensure "Safe Mode". Make sure that the "oasis" Add-on is turned On in SteamVR's Settings, under "Startup/Shutdown", and "Manage Add-Ons"
+
+![image](https://github.com/user-attachments/assets/bc3347bd-7ec7-4f78-b77f-f9559047ea0c)
+![image](https://github.com/user-attachments/assets/8e8ab899-db40-44f9-9944-416f928f8951)
+
+# Making sure SteamVR is set as OpenXR runtime
+
+Application using OpenXR require manual selection of the OpenXR runtime. In SteamVR's Settings, under "OpenXR", make sure that "Current OpenXR Runtime" is set to "SteamVR". Otherwise, click "Set SteamVR As OpenXR Runtime":
+
+![image](https://github.com/user-attachments/assets/ebfc53b2-9537-4479-adca-82de568c1829)
+
+![image](https://github.com/user-attachments/assets/88161f26-9105-4e0e-963a-c92494ef96dd)
+
+# Disabling ALL OpenXR API Layers
+
+To remove any unnecessary variables from the troubleshooting, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers".
