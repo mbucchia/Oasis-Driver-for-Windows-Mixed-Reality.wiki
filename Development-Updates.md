@@ -13,26 +13,9 @@ Restricted to Nvidia GPUs due to the way Valve/SteamVR interfaces to the GPU dri
 
 ## What is supported?
 
-- Headset 6DoF tracking.
-- Motion Controller 6DoF tracking.
-- Motion Controller buttons & haptics. Touch controller emulation for compatibility.
-- Motion Controller battery state.
-- Rendering with Hidden Area Mesh.
-- Display at 90 Hz or 60 Hz.
-- Running OpenVR and OpenXR applications.
-- All SteamVR base features: overriding resolution, remapping controller buttons, motion smoothing, SteamVR overlay apps...
-- Color gain/brightness settings.
-- FOV Tangents.
-- IPD slider (_HP Reverb G2 and Samsung Odyssey only_).
-- Eye Tracking (_HP Reverb G2 Omnicept only_).
+See [[Frequently Asked Questions#what-is-supported]].
 
-**Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.**
-
-## What is not supported (compared to the original Windows Mixed Reality product)?
-
-- No cliffhouse. Instead, use SteamVR Home.
-- No Windows menu. Instead, use SteamVR dashboard.
-- No "flashlight" passthrough.
+## Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.
 
 # July 5th, 2025 - Progress update
 
