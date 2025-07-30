@@ -28,4 +28,11 @@ Application using OpenXR require manual selection of the OpenXR runtime. In Stea
 
 # Disabling ALL OpenXR API Layers
 
-To remove any unnecessary variables from the troubleshooting, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers".
+To remove any unnecessary variables from the troubleshooting process, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers".
+
+# Restoring settings to Defaults
+
+Reset all settings to default values in order to eliminate bogus settings. In SteamVR's Settings, under "Windows Mixed Reality", click "Reset Page To Default", then restart SteamVR.
+
+![image](https://github.com/user-attachments/assets/cfcad464-a6b9-4267-bd9a-7568c1795164)
+
