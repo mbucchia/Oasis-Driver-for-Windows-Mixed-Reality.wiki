@@ -20,7 +20,7 @@ This option allows overriding the brightness via software gamma correction.
 
 This option - **only useful with HP Reverb G2 Omnicept** - can be used to turn off eye tracking. This can be useful if experiencing crashes when eye tracking is available with your headset. **This option requires restarting SteamVR.**
 
-## Advanced Settings
+# Advanced Settings
 
 **These settings are for expert users. Do not modify them if unsure. Do not blindly follow online videos and tutorials.**
 
