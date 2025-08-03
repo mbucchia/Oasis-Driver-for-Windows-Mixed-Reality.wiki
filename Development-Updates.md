@@ -1,24 +1,3 @@
-# June 7th, 2025 - Revealing Oasis driver for Windows Mixed Reality
-
-Watch the reveal teaser video below:
-
-[![Teaser video on Youtube](https://img.youtube.com/vi/YhNzIoGNm4o/0.jpg)](https://www.youtube.com/watch?v=YhNzIoGNm4o)
-
-> Oasis was the internal code name for Windows Mixed Reality at Microsoft - and also my favorite drink growing up in France!!
-> 
-> The Oasis driver is a native SteamVR driver (Direct Mode), it does not need the Mixed Reality Portal. It supports full 6DoF functionality, along with motion controllers. (Also, btw, it is NOT Monado and doesn't use any of their code).
-Restricted to Nvidia GPUs due to the way Valve/SteamVR interfaces to the GPU drivers.
-> 
-> Coming Fall 2025.
-
-## What is supported?
-
-See [[Frequently Asked Questions#what-is-supported]].
-
-## Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.
-
----
-
 # August 2nd, 2025 - Progress update
 
 ## Projected launch date
@@ -166,3 +145,24 @@ There are several approaches I explored over the last 2 years to re-establish fu
 
   ![Block Diagram of Oasis driver](https://github.com/user-attachments/assets/d10b6442-471d-46fe-b1b5-0c8126498cdb)
   _Block Diagram of the new Windows Mixed Reality implementation with Oasis._
+
+---
+
+# June 7th, 2025 - Revealing Oasis driver for Windows Mixed Reality
+
+Watch the reveal teaser video below:
+
+[![Teaser video on Youtube](https://img.youtube.com/vi/YhNzIoGNm4o/0.jpg)](https://www.youtube.com/watch?v=YhNzIoGNm4o)
+
+> Oasis was the internal code name for Windows Mixed Reality at Microsoft - and also my favorite drink growing up in France!!
+> 
+> The Oasis driver is a native SteamVR driver (Direct Mode), it does not need the Mixed Reality Portal. It supports full 6DoF functionality, along with motion controllers. (Also, btw, it is NOT Monado and doesn't use any of their code).
+Restricted to Nvidia GPUs due to the way Valve/SteamVR interfaces to the GPU drivers.
+> 
+> Coming Fall 2025.
+
+## What is supported?
+
+See [[Frequently Asked Questions#what-is-supported]].
+
+## Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.
