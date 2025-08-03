@@ -17,6 +17,58 @@ See [[Frequently Asked Questions#what-is-supported]].
 
 ## Requires Nvidia GPU. This limitation is imposed by the Direct Mode support in SteamVR.
 
+---
+
+# August 2nd, 2025 - Progress update
+
+## Projected launch date
+
+The tentative global release date is August 29th. **This date is subject to Valve approving release on Steam.**
+
+## Progress since July 5th
+
+Top blocker issues were resolved!
+
+- Fixed undesirable offset with the head tracking which resulted in incorrect parallax.
+- Fixed undesirable offset with the motion controllers tracking, which resulted in a mismatch between hand position and on-screen controller display.
+- Fixed a bug in the distortion profiles that caused the view to appear slightly zoomed out. Also fixed the distortion profile for HP Reverb G2, which reduces chromatic aberration.
+
+Several other improvements:
+
+- Added controller model for the Samsung Odyssey controllers. This is a cosmetic change.
+- Added support for the IPD slider on Samsung Odyssey (was already supported on HP Reverb G2).
+- Added IPD slider "dead-zone" to avoid popping up the IPD overlay when putting the headset on.
+- Fixed bugs with haptics amplitude and duration.
+- Fixed a bug where the driver crashed if the installation folder contained certain characters.
+
+Preparation for the launch:
+
+- Submitted a build of the driver to Valve in order to get acceptance into the store (and begin the 2-week mandatory "Coming soon" period).
+- Written all sorts of documentation (on this wiki) in preparation for launch, in particular a walkthrough of the [[Settings]] and a [[Troubleshooting Guide]] to quickly resolve basic issues.
+
+New features:
+
+- Initial support for camera passthrough. Extremely experimental at this time, but good enough to have a minimal replacement for the "flashlight". Investigating how to properly integrate room view, but that feature likely won't be ready for the first release.
+
+  ![Passthrough example](https://github.com/user-attachments/assets/0dc72b2c-7673-44d3-9cbc-e0b1236db334)<br>
+  _Monoscopic passthrough camera view attached to the motion controller._
+
+- Added support for tracking QR codes. QR codes will appear as virtual Vive Trackers. This is probably only useful if developers take advantage of it. It was helpful to me when debugging tracking issues!
+
+## Top remaining issues
+
+- There is no anchor to the room. This means that every time SteamVR starts, you must recenter your play-space (via the Dashboard recenter button). This is fine for seated experience, but inconvenient for standing/room experience. Currently investigating how to create permanent anchors.
+
+- Passthrough "room view" is not properly aligned with the headset's cameras. This is a deal-breaker for using SteamVR's room view, but the passthrough camera can still be used "flashlight"-style with motion controllers.
+
+- The FOV tangents optimization is broken after my updates to the distortion profiles. Should be fixed in time for launch.
+
+## Update for AMD users
+
+AMD has had a version of my Oasis driver since 6/30/2025, and they have not looked at it yet. I have provided them with the specific details on 6/30/2025 of what they need their driver to do differently in order to acquire display to the WMR headsets. At this point, I consider it "dead in the water" and will not pursue further efforts to support AMD graphic cards for launch. If AMD decides to spend time on it later, I will pick it up from there.
+
+---
+
 # July 5th, 2025 - Progress update
 
 ## Progress since June 7th
