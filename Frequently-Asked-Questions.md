@@ -83,13 +83,14 @@ No.
 - FOV Tangents (this option allows you to reduce FOV in order to gain performance).
 - IPD slider (_Samsung Odyssey and HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
-- Some sort of camera passthrough (TBA - this feature will be improved after launch)
+- Basic monoscopic camera passthrough (Room view passthrough is also being worked on).
 
 ### <u>What is not supported (compared to the original Windows Mixed Reality product)?</u>
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
 - No advanced drawing of room boundaries. Instead, use SteamVR "chaperone" (fixed shape).
+- No support for 32-bit OpenXR applications (uncommon). SteamVR does not support 32-bit OpenXR applications. 
 
 ### <u>Can it run applications outside of Steam?</u>
 
