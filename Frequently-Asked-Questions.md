@@ -2,11 +2,11 @@
 
 No. It will be released when it is ready, which will likely be _no earlier than_ Fall 2025 (hint: "Fall" starts in September).
 
-### <u>Where will I get it?</u>
+### <u>Where can I get it?</u>
 
 On the [Steam store page](https://store.steampowered.com/app/3824490/) (**Currently not publicly accessible**).
 
-### <u>Will it be free of charge?</u>
+### <u>Is it free of charge?</u>
 
 Yes.
 
@@ -113,7 +113,7 @@ Yes and No.
 
 You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but is is **HIGHLY NOT RECOMMENDED** and you will not receive technical support in that configuration.
 
-### <u>Will it be open source?</u>
+### <u>Is it open source?</u>
 
 No.
 
