@@ -40,7 +40,7 @@ New features:
 
 - Passthrough "room view" is not properly aligned with the headset's cameras. This is a deal-breaker for using SteamVR's room view, but the passthrough camera can still be used "flashlight"-style with motion controllers.
 
-- The FOV tangents optimization is broken after my updates to the distortion profiles. Should be fixed in time for launch.
+- ~~The FOV tangents optimization is broken after my updates to the distortion profiles. Should be fixed in time for launch.~~ FIXED.
 
 ## Update for AMD users
 
@@ -92,9 +92,9 @@ The driver shown in the teaser video was a "minimum viable product" to produce t
 
 ## Top 3 remaining issues
 
-- There is still a slight undesirable offset with the head tracking, which results in incorrect parallax when moving your head in certain directions. This can be solved through manual tweaking but currently investigating a more automated solution.
+- ~~There is still a slight undesirable offset with the head tracking, which results in incorrect parallax when moving your head in certain directions. This can be solved through manual tweaking but currently investigating a more automated solution.~~ FIXED
 
-- There is still a slight undesirable offset with the motion controllers tracking, which results in a mismatch between hand position and on-screen controller display. This can be solved through manual tweaking but currently investigating a more automated solution.
+- ~~There is still a slight undesirable offset with the motion controllers tracking, which results in a mismatch between hand position and on-screen controller display. This can be solved through manual tweaking but currently investigating a more automated solution.~~ FIXED
 
 - Driver does not work on AMD and Intel graphics cards.
   - I have sent a version of the driver to AMD for them to investigate. As far as I am concerned, the issue can only be fixed through a graphics card driver change that AMD could make.
