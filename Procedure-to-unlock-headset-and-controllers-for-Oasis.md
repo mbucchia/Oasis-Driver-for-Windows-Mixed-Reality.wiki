@@ -1,4 +1,4 @@
-## If you don't follow these instructions precisely, things WILL NOT WORK.
+# If you don't follow these instructions precisely, things WILL NOT WORK.
 
 This procedure is necessary in order to make your headset and motion controllers usable with Oasis.
 - **This procedure must be run once on each computer where you will use Oasis**.
