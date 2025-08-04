@@ -90,7 +90,8 @@ No.
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
 - No advanced drawing of room boundaries. Instead, use SteamVR "chaperone" (fixed shape).
-- No support for 32-bit OpenXR applications (uncommon). SteamVR does not support 32-bit OpenXR applications. 
+- No support for 32-bit OpenXR applications (uncommon). SteamVR does not support 32-bit OpenXR applications.
+- No pairing of motion controllers through the built-in Bluetooth (HP Reverb and Samsung Odyssey+). Instead, use computer Bluetooth or USB Bluetooth dongle.
 
 ### <u>Can it run applications outside of Steam?</u>
 
