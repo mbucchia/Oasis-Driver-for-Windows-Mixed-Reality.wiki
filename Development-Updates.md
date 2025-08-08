@@ -36,7 +36,7 @@ New features:
 
 ## Top remaining issues
 
-- There is no anchor to the room. This means that every time SteamVR starts, you must recenter your play-space (via the Dashboard recenter button). This is fine for seated experience, but inconvenient for standing/room experience. Currently investigating how to create permanent anchors.
+- ~~There is no anchor to the room. This means that every time SteamVR starts, you must recenter your play-space (via the Dashboard recenter button). This is fine for seated experience, but inconvenient for standing/room experience. Currently investigating how to create permanent anchors.~~ FIXED.
 
 - Passthrough "room view" is not properly aligned with the headset's cameras. This is a deal-breaker for using SteamVR's room view, but the passthrough camera can still be used "flashlight"-style with motion controllers.
 
