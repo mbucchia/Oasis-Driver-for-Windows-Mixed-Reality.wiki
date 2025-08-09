@@ -33,3 +33,7 @@ With this window left opened, you may now reproduce your issue.
 When done, go back to this window, and press any key to terminate collection of logs. **DO NOT CLOSE THIS WINDOW WITH THE X SIGN IN THE TOP RIGHT CORNER.**
 
 A file named `DriverTracing.etl` was created in the "Tracing" subfolder.
+
+# Saving a Core Dump
+
+After a crash, head to `%LocalAppData\CrashDumps%` and grab the most recent `vrserver.exe.xxxxx.dmp` file. The file shall be compressed before being sent over to the developer.
