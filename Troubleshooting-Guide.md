@@ -27,6 +27,12 @@ Application using OpenXR require manual selection of the OpenXR runtime. In Stea
 
 ![image](https://github.com/user-attachments/assets/88161f26-9105-4e0e-963a-c92494ef96dd)
 
+# Disabline ALL other SteamVR Add-Ons
+
+To remove any unnecessary variables from the troubleshooting process, turn of all SteamVR Add-Ons other than "oasis" in SteamVR's Settings, under "Startup/Shutdown", then "Manage Add-Ons".
+
+![image](https://github.com/user-attachments/assets/2e4b2a42-3f9b-4ab3-99dc-df33910484ca)
+
 # Disabling ALL OpenXR API Layers
 
 To remove any unnecessary variables from the troubleshooting process, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers".
