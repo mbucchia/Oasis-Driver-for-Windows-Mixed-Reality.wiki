@@ -36,4 +36,4 @@ A file named `DriverTracing.etl` was created in the "Tracing" subfolder.
 
 # Saving a Core Dump
 
-After a crash, head to `%LocalAppData\CrashDumps%` and grab the most recent `vrserver.exe.xxxxx.dmp` file. The file shall be compressed before being sent over to the developer.
+After a crash, head to `%LocalAppData%\CrashDumps` and grab the most recent `vrserver.exe.xxxxx.dmp` file. The file shall be compressed before being sent over to the developer.
