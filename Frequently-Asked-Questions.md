@@ -90,7 +90,6 @@ No.
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
-- No advanced drawing of room boundaries. Instead, use SteamVR "chaperone" (fixed shape).
 - No support for 32-bit OpenXR applications (uncommon). SteamVR does not support 32-bit OpenXR applications.
 - No pairing of motion controllers through the built-in Bluetooth (HP Reverb and Samsung Odyssey+). Instead, use computer Bluetooth or PCIe/USB Bluetooth dongle.
 
@@ -107,6 +106,10 @@ Some common examples:
 
 Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
 
+### <u>Can I use "Open Space Calibrator" with it?</u>
+
+Yes. I tested using Index Controllers. Note that Open Space Calibrator seems to crash often for various reasons. This doesn't seem related to Oasis, all the crashes I observed were inside Open Space Calibrator fragile hooks.
+
 ### <u>Can I use "OpenComposite" with it?</u>
 
 Yes and No.
@@ -119,6 +122,8 @@ No.
 
 ### <u>Tell me more about "Oasis"</u>
 
-It is a brand of soft drinks that you can purchase in Europe and that I consistently enjoyed while growing up in France. It is truly fantastic, with my favorite flavor being the "Tropical" one. I miss it, now that I live outside of France.
+Oasis was the internal codename for Windows Mixed Reality within the Microsoft team.
+
+Also, it is a brand of soft drinks that you can purchase in Europe and that I consistently enjoyed while growing up in France. It is truly fantastic, with my favorite flavor being the "Tropical" one. I miss it, now that I live outside of France.
 
 ![image](https://github.com/user-attachments/assets/bcaea347-ab80-454a-b3dd-a7aaa85b67c6)
