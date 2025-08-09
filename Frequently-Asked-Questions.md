@@ -1,6 +1,6 @@
 ### <u>Is it released yet?</u>
 
-No. It will be released when it is ready, which will likely be _no earlier than_ Fall 2025 (hint: "Fall" starts in September).
+No. It will be released when it is ready, which will be _no earlier than_ Aug 29th 2025.
 
 ### <u>Where can I get it?</u>
 
