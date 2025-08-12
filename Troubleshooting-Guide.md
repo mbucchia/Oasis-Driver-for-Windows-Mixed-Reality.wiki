@@ -11,7 +11,7 @@
 - **I have restarted the computer**. This solves the majority of problems.
 - **I have (re)run the [[Procedure to unlock headset and controllers for Oasis]]**. Always try re-running the unlock procedure in case of issues.
 - **I have (re)done [[Pairing Motion Controllers]].**
-- **I have done Clearing Environment Data in the [[Settings]] and re-done [[Setting Up Tracking]].**
+- **I have done Clearing Environment Data in the [[Settings]] and re-done [[Setting up tracking]].**
 
 # Making sure the Oasis driver is enabled
 
