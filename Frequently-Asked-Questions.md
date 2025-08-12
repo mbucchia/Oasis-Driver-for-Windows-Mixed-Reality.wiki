@@ -20,6 +20,8 @@ Yes.
 
 **However this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
 
+You can still try [[Using with older versions of Windows]], but again **do not bug the developer with support questions** for this configuration.
+
 ### <u>Does it work with Linux and derivatives?</u>
 
 No.
