@@ -4,7 +4,7 @@ No. It will be released when it is ready, which will be _no earlier than_ Aug 29
 
 ### <u>Where can I get it?</u>
 
-On the [Steam store page](https://store.steampowered.com/app/3824490/) (**Currently not publicly accessible**).
+On the [Steam store page](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
 ### <u>Is it free of charge?</u>
 
