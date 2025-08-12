@@ -4,6 +4,7 @@ This procedure is necessary in order to make your headset and motion controllers
 - **This procedure must be run once on each computer where you will use Oasis**.
 - **This procedure must be run once with each headset that you will use with Oasis**.
 - **This procedure must be run after every time you paired a new motion controller that you will use with Oasis**.
+- **This procedure must be run after upgrading/reinstalling Windows in-place (but Windows Update is OK).**
 
 
 1) Exit SteamVR completely.
