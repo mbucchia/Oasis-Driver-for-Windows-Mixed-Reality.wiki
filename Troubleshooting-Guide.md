@@ -8,9 +8,10 @@
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
 - **The "Oasis Driver for Windows Mixed Reality" application in Steam is up-to-date.** Developer does not provide support for older versions of the application.
 - **SteamVR is up-to-date.** If running the SteamVR Beta, please opt-out of the Beta and try with the stable version.
+- **I have restarted the computer**. This solves the majority of problems.
 - **I have (re)run the [[Procedure to unlock headset and controllers for Oasis]]**. Always try re-running the unlock procedure in case of issues.
 - **I have (re)done [[Pairing Motion Controllers]].**
-- **I have restarted the computer**. This solves the majority of problems.
+- **I have done Clearing Environment Data in the [[Settings]] and re-done [[Setting Up Tracking]].**
 
 # Making sure the Oasis driver is enabled
 
