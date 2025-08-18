@@ -69,7 +69,7 @@ No.
 
 - Mixed Reality Portal **is not needed** and will not do anything.
 - Windows Mixed Reality for SteamVR (Steam store) **is not needed** and will not do anything.
-- OpenXR for Windows Mixed Reality (Microsoft store) **is not needed** and will not do anything.
+- OpenXR (and OpenXR Tools) for Windows Mixed Reality (Microsoft store) **is not needed** and will not do anything.
 - Headset companion apps, such as the Mixed Reality Headset or HP Reverb G2 VR Headset Setup (Microsoft Store) **are not needed** and will not function.
 
 ### <u>What is supported?</u>
