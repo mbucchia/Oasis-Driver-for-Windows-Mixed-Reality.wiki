@@ -2,10 +2,10 @@ It is possible to use Oasis Driver for Windows Mixed Reality with Window 11 pre-
 
 **NOTE THAT THE DEVELOPER WILL ONLY PROVIDE SUPPORT IF YOU ARE ON THE LATEST VERSION OF WINDOWS 11.**
 
+**NOTE FOR WINDOWS 10 USERS:** Computer may randomly lock-up when connecting the headset. This issue does not happen with Windows 11. Time to upgrade. 
+
 If you are going to use Oasis Driver for Windows Mixed Reality with older versions of Windows, it is recommended to disable the driver for your headset in the Device Manager:
 
 ![image](https://github.com/user-attachments/assets/7d819e74-e8f5-4e38-9f6e-237deb64ed92)
 
 This will prevent all sorts of incompatibilities and inconveniences with Oasis Driver for Windows Mixed Reality.
-
-**NOTE FOR WINDOWS 10 USERS:** Computer may randomly lock-up when connecting the headset. This issue does not happen with Windows 11. Time to upgrade. 
