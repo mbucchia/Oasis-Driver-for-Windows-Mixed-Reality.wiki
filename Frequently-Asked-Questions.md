@@ -112,6 +112,11 @@ One trick that may not be obvious at first is closing the SteamVR dashboard with
 
 ![image](https://github.com/user-attachments/assets/67b08261-bbd9-4763-b8cf-888824265cf5)
 
+### <u>The joysticks on my motion controllers are acting up, what should I do?</u>
+
+Try increasing the joystick deadzone. Go to SteamVR Settings, "Controllers", then "Edit Thumbstick Settings".  Raise the value of "Thumbstick Deadzone" until the issue disappears.
+
+![image](https://github.com/user-attachments/assets/e04547aa-4154-4800-b9a4-9cff742b4e7a)
 
 ### <u>I am having issues, what do I do?</u>
 
