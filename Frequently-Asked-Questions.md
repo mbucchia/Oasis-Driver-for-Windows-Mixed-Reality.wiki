@@ -116,7 +116,19 @@ Yes. I tested using Index Controllers. Note that Open Space Calibrator seems to 
 
 Yes and No.
 
-You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but is is **HIGHLY NOT RECOMMENDED** and you will not receive technical support in that configuration.
+You _can_ use OpenComposite, however the main selling point of it is to bypass SteamVR. Since Oasis is a SteamVR native driver, you will not be able to do that. SteamVR has to run. You _can_ still use OpenComposite to enable 3rd party OpenXR add-ons, but it is **HIGHLY NOT RECOMMENDED** and you will not receive technical support in that configuration.
+
+### <u>Can I use "OpenXR Toolkit" with it?</u>
+
+Yes and No.
+
+OpenXR Toolkit is no longer officially in development, and it is **HIGHLY NOT RECOMMENDED** to use it. You will not receive technical support in that configuration.
+
+### <u>Do I still need to use "OpenXR-Vk-D3D12"?</u>
+
+No.
+
+This tool was needed for certain applications, such as BeamNG.Drive, with the original OpenXR for Windows Mixed Reality, but is not needed when using Oasis Driver for Windows Mixed Reality.
 
 ### <u>Is it open source?</u>
 
