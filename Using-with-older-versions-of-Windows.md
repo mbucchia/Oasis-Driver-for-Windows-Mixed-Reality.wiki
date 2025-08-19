@@ -8,3 +8,4 @@ If you are going to use Oasis Driver for Windows Mixed Reality with older versio
 
 This will prevent all sorts of incompatibilities and inconveniences with Oasis Driver for Windows Mixed Reality.
 
+**NOTE FOR WINDOWS 10 USERS:** Computer may randomly lock-up when connecting the headset. This issue does not happen with Windows 11. Time to upgrade. 
