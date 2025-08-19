@@ -1,7 +1,3 @@
-### <u>Is it released yet?</u>
-
-No. It will be released when it is ready, which will be _no earlier than_ Aug 29th 2025.
-
 ### <u>Where can I get it?</u>
 
 On the [Steam store page](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
@@ -107,6 +103,10 @@ Some common examples:
 - X-Plane 11 uses OpenVR and X-Plane 12 uses OpenXR...
 
 Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
+
+### <u>I am having issues, what do I do?</u>
+
+Follow the [[Troubleshooting Guide]].
 
 ### <u>Can I use "Open Space Calibrator" with it?</u>
 
