@@ -104,6 +104,15 @@ Some common examples:
 
 Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
 
+### <u>Can I used it without motion controllers?</u>
+
+Yes.
+
+One trick that may not be obvious at first is closing the SteamVR dashboard without motion controllers! In order to do that, you have to right-click the SteamVR Status dialog, then press "Toggle dashboard":
+
+![image](https://github.com/user-attachments/assets/67b08261-bbd9-4763-b8cf-888824265cf5)
+
+
 ### <u>I am having issues, what do I do?</u>
 
 Follow the [[Troubleshooting Guide]].
