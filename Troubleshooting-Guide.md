@@ -20,6 +20,12 @@ Following certain types of crashes, SteamVR may disable drivers in order to ensu
 ![image](https://github.com/user-attachments/assets/bc3347bd-7ec7-4f78-b77f-f9559047ea0c)
 ![image](https://github.com/user-attachments/assets/8e8ab899-db40-44f9-9944-416f928f8951)
 
+# Clearing Environment Data
+
+When first moving from the Mixed Reality Portal to Oasis Driver for Windows Mixed Reality, some data may be incorrect carried over. This may lead to a recurring crash shortly after opening SteamVR. To eliminate this issue, open SteamVR's Settings, then under "Windows Mixed Reality", set "Clear Environment Data" to "Clear on next start". Restart SteamVR to complete the operation.
+
+![image](https://github.com/user-attachments/assets/9cc758cd-ff4e-4eb1-bed8-27767dd41754)
+
 # Making sure SteamVR is set as OpenXR runtime
 
 Application using OpenXR require manual selection of the OpenXR runtime. In SteamVR's Settings, under "OpenXR", make sure that "Current OpenXR Runtime" is set to "SteamVR". Otherwise, click "Set SteamVR As OpenXR Runtime":
@@ -28,7 +34,7 @@ Application using OpenXR require manual selection of the OpenXR runtime. In Stea
 
 ![image](https://github.com/user-attachments/assets/88161f26-9105-4e0e-963a-c92494ef96dd)
 
-# Disabline ALL other SteamVR Add-Ons
+# Disabling ALL other SteamVR Add-Ons
 
 To remove any unnecessary variables from the troubleshooting process, turn of all SteamVR Add-Ons other than "oasis" in SteamVR's Settings, under "Startup/Shutdown", then "Manage Add-Ons".
 
