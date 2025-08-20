@@ -31,7 +31,7 @@ With SteamVR there is no such thing. When you first run the Oasis driver, it is 
 
 If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds!!
 
-<u>There is a very easy remedy</u>: use the Clear Environment Data (in the [[Settings]]) to delete the bad data and start again!
+<u>There is a very easy remedy</u>: Follow [[Troubleshooting Guide#clearing-environment-data]] to clear out the bogus data!
 
 ## Progress since August 2nd
 
