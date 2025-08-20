@@ -4,6 +4,8 @@
 
 The global release date is **August 29th**, with the driver entering code freeze earlier today and the final approval from Valve completed a week ago.
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f48fa84e-d721-4d77-836c-19c6a50cd55e" />
+
 I have been sick with a severe cold for the last 3 days and will now take a week off before the release!
 
 ## Top 3 things to know before launch
