@@ -1,3 +1,79 @@
+# August 19th, 2025 - Progress update
+
+## Confirmed launch date
+
+The global release date is **August 29th**, with the driver entering code freeze earlier today and the final approval from Valve completed a week ago.
+
+I have been sick with a severe cold for the last 3 days and will now take a week off before the release!
+
+## Top 3 things to know before launch
+
+### Bluetooth limitations
+
+Oasis will not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. Instead, Oasis will require that you use Windows Bluetooth in order to pair your motion controllers.
+
+- if your computer already has built-in Bluetooth, you are fine.
+- if you already have an add-on PCI Express or USB Bluetooth interface, you are fine.
+
+If you have neither of the above, you can purchase a cheap USB Bluetooth dongle like this one ($10 in the US): https://a.co/d/5haSNGn
+
+If you don't plan on using your motion controllers, you are also fine, Oasis will work without motion controllers.
+
+### Room Setup
+
+The original Mixed Reality Portal had what we call an "OOBE" (pronounced "ooo-bee"), or Out-Of-Box Experience. That was the phase during which you had to follow the tutorial, look around and aim at things. This phase was actually important to give a chance to the Mixed Reality driver to learn about your room as you followed the steps.
+
+With SteamVR there is no such thing. When you first run the Oasis driver, it is highly encouraged that you take a moment look around the room to give a chance to the driver to learn about the room, and only then (after a minute or so), you shall proceed with the SteamVR "Room Setup", where you can calibrate your starting position, height, and create room boundaries.
+
+### Recurring crash and Environment Data
+
+If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds!!
+
+<u>There is a very easy remedy</u>: use the Clear Environment Data (in the [[Settings]]) to delete the bad data and start again!
+
+## Progress since August 2nd
+
+A group of 15 beta testers got their hands on Oasis and have been doing a stellar job for the past 2 weeks!
+
+As part of this process, several improvements and fixes were completed:
+
+- Significantly improved tracking prediction, both for the head mounted display and the motion controllers.
+- Completed "room anchor" selection, a process that makes the playspace, player height and default room position repeatable across restarts of SteamVR.
+- Further improved motion controller fidelity (offsets).
+- Added a setting to attenuate or disable motion controller vibrations.
+- Revised selection of the "base resolution" to match more closely with the expected experience (1.4x panel resolution).
+- Fixed an issue that caused audio devices to be hidden in Windows and unusable by SteamVR.
+- Fixed an issue that manifested with about 50% of the HP Reverb G2 users and that caused a visual glitch across the display.
+- Added a small joystick deadzone enabled by default to deal with our worn-out motion controllers. Further deadzoning is available through SteamVR settings.
+- Fixed the FOV tangents feature.
+- Fixed various Windows permission errors in the unlock tool.
+
+Here is a sample of games that have been tested so far, without any blocking issue reported:
+
+| | | | |
+|---|---|---|---|
+| Asgard Wrath (Revive) | Assetto Corsa | Assetto Corsa Competizione | Automobilista 2 |
+| Beat Saber | Blade and Sorcery | Bonelab | Boneworks |
+| Contractors VR | DCS | Elite Dangerous | Half-Life: Alyx |
+| Half-Life 2: VR | iRacing | Luke Ross Real VR | Flight Simulator 2020 |
+| Flight Simulator 2024 | No Man's Sky | Pavlov VR | Pinball FX2 VR |
+| Pistol Whip | RecRoom | Subnautica | Tee Time Golf |
+| VAIL | VRChat | VTOL VR | X-Plane 12 |
+
+## Top remaining issues (will be addressed post-launch)
+
+- Passthrough "room view" is still not working properly and has been disabled, however the passthrough camera can still be used "flashlight"-style with motion controllers, providing a form a passthrough to navigate around without removing the headset.
+
+- (_HP Reverb G2 v2 only_): One some revisions of the HP Reverb G2 v2, the passthrough camera are incorrectly being displayed side-ways (rotated by 90 degrees).
+
+- (_HP Reverb G2 Omnicept only_): The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode.
+
+- There is a serious issue, which we have only been able to reproduce on one unit so far, where the distortion does not appear correct, causing a convergence issue for the user (and some discomfort). It is unclear how many units may be affected by this issue.
+
+## Update for AMD users
+
+No update.
+
 # August 2nd, 2025 - Progress update
 
 ## Projected launch date
