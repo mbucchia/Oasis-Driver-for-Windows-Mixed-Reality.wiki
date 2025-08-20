@@ -20,7 +20,7 @@ Quick steps that resolve 99% of the issues:
 
 # Making sure the Oasis driver is enabled
 
-Following certain types of crashes, SteamVR may disable drivers in order to ensure "Safe Mode". Make sure that the "oasis" Add-on is turned On in SteamVR's Settings, under "Startup/Shutdown", and "Manage Add-Ons"
+Following certain types of crashes, SteamVR may disable drivers in order to ensure "Safe Mode". Make sure that the "oasis" Add-on is turned On in SteamVR's Settings, under "Startup/Shutdown", and "Manage Add-Ons". If "Manage Add-Ons" is not visible, try enabling "Advanced Settings" in the bottom-left corner.
 
 ![image](https://github.com/user-attachments/assets/bc3347bd-7ec7-4f78-b77f-f9559047ea0c)
 ![image](https://github.com/user-attachments/assets/8e8ab899-db40-44f9-9944-416f928f8951)
@@ -41,13 +41,13 @@ Application using OpenXR require manual selection of the OpenXR runtime. In Stea
 
 # Disabling ALL other SteamVR Add-Ons
 
-To remove any unnecessary variables from the troubleshooting process, turn of all SteamVR Add-Ons other than "oasis" in SteamVR's Settings, under "Startup/Shutdown", then "Manage Add-Ons".
+To remove any unnecessary variables from the troubleshooting process, turn of all SteamVR Add-Ons other than "oasis" in SteamVR's Settings, under "Startup/Shutdown", then "Manage Add-Ons". If "Manage Add-Ons" is not visible, try enabling "Advanced Settings" in the bottom-left corner.
 
 ![image](https://github.com/user-attachments/assets/2e4b2a42-3f9b-4ab3-99dc-df33910484ca)
 
 # Disabling ALL OpenXR API Layers
 
-To remove any unnecessary variables from the troubleshooting process, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers".
+To remove any unnecessary variables from the troubleshooting process, turn of all OpenXR API Layers in SteamVR's Settings, under "OpenXR", then "Manage OpenXR API Layers". If "Manage OpenXR API Layers" is not visible, try enabling "Advanced Settings" in the bottom-left corner.
 
 # Restoring settings to Defaults
 
