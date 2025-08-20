@@ -39,7 +39,7 @@ Find the folder named `WindowsHolographicDevices` and delete it.
 
 ![image](https://github.com/user-attachments/assets/8b3e8eee-e8a1-4228-b6d7-9797cd5dc910)
 
-You may not start SteamVR and perform the "Clear Environment Data" steps above once again. At this point now, all the previous data should really be gone.
+You may now start SteamVR and perform the "Clear Environment Data" steps above once again. At this point now, all the previous data should really be gone.
 
 # Making sure SteamVR is set as OpenXR runtime
 
