@@ -38,7 +38,7 @@ This option allows overriding the gamma correction of individual Red-Green-Blue 
 
 ## Horizontal & Vertical FOV Tangents
 
-This option can be used to reduce FOV (and therefore rendering resolution). It will result in immersion being diminished due to the wider FOV, with potential improvements in performance. **This option requires restarting SteamVR.**
+This option can be used to reduce FOV (and therefore rendering resolution). It will result in immersion being diminished due to the narrower FOV, with potential improvements in performance. **This option requires restarting SteamVR.**
 
 ## Use Hidden Area Mesh
 
