@@ -104,7 +104,7 @@ Some common examples:
 
 Note that some of the early Microsoft Store applications do not use OpenVR nor OpenXR, but instead used the Windows Mixed Reality API. These applications will not be supported. There are only very few of them, and they were mostly demos/small free apps. None of them are AAA content.
 
-### <u>Can I used it without motion controllers?</u>
+### <u>Can I use it without motion controllers?</u>
 
 Yes.
 
