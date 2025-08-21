@@ -124,7 +124,7 @@ Follow the [[Troubleshooting Guide]].
 
 ### <u>Can I use "Open Space Calibrator" with it?</u>
 
-Yes. I tested using Index Controllers. Note that Open Space Calibrator seems to crash often for various reasons. This doesn't seem related to Oasis, all the crashes I observed were inside Open Space Calibrator fragile hooks.
+Yes. I tested using Index Controllers. Note that Open Space Calibrator seems to crash occasionally. This doesn't seem related to Oasis, all the crashes I observed were inside Open Space Calibrator fragile hooks.
 
 ### <u>Can I use "OpenVR Motion Compensation" with it?</u>
 
