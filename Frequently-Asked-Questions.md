@@ -126,6 +126,10 @@ Follow the [[Troubleshooting Guide]].
 
 Yes. I tested using Index Controllers. Note that Open Space Calibrator seems to crash often for various reasons. This doesn't seem related to Oasis, all the crashes I observed were inside Open Space Calibrator fragile hooks.
 
+### <u>Can I use "OpenVR Motion Compensation" with it?</u>
+
+No. There is a bug in OVRMC that I reported [here](https://github.com/openvrmc/OpenVR-MotionCompensation/issues/31) causing a crash today. This isn't anything I can fix. You can try replacing the OVRMC DLL with [this one](https://github.com/user-attachments/files/21908297/driver_00vrmotioncompensation.zip), but I'm giving it to you as-is without any support.
+
 ### <u>Can I use "OpenComposite" with it?</u>
 
 Yes and No.
