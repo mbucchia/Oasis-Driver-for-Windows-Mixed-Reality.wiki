@@ -36,7 +36,7 @@ When first moving from the Mixed Reality Portal to Oasis Driver for Windows Mixe
 
 ![image](https://github.com/user-attachments/assets/9cc758cd-ff4e-4eb1-bed8-27767dd41754)
 
-If that still doesn't solve the issue, you may have to manually delete some files. Make sure SteamVR is shut down. Open a File Explorer window, then type `C:\ProgramData` in the nagivation bar:
+If that still doesn't solve the issue, you may have to manually delete some files. Make sure SteamVR is shut down. Open a File Explorer window, then type `C:\ProgramData` in the navigation bar. Note that this folder is typically hidden by Windows, therefore you must type in the full name to enter it.
 
 ![image](https://github.com/user-attachments/assets/e1e14283-5222-4ecf-a224-0796e3d5b1e7)
 
