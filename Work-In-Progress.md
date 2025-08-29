@@ -1,0 +1,9 @@
+In addition to fixing the [[Known Issues]], the following ideas and features are under consideration:
+
+- Support for manually adjusting Chromatic Aberration correction. This was previously offered as a registry hack with Mixed Reality Portal and is being investigated as a more user-friendly setting.
+
+- Implement "Room View" passthrough, like available on Valve Index or HTC Vive headsets.
+
+- Allow to customize vertical FOV tangents individually, a feature often requested by simmers.
+
+- Provide in-driver CAS sharpening, as offered by popular (but no longer supported) tools such as vrperfkit or OpenXR Toolkit.
