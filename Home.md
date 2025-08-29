@@ -16,3 +16,25 @@ If you are here, then you are most likely looking for one of the following thing
 - <u>You have exhausted all of the resources above</u>, and you are [filing a bug](../issues).
   - Most issues are user errors or misconfigurations and not actual bugs. Use the resources above to resolve these issues.
   - Really, please, do not waste my time by skipping the documentation and [[Troubleshooting Guide]]. The answer you are looking for is likely already there.
+
+# Quickstart
+
+Before you get started, it is important to understand the following:
+- **Mixed Reality Portal** is not needed and will not do anything.
+- **Windows Mixed Reality for SteamVR** (Steam store) is not needed and will not do anything.
+- **OpenXR (and OpenXR Tools) for Windows Mixed Reality** (Microsoft store) is not needed and will not do anything.
+- Headset companion apps, such as the Mixed Reality Headset or HP Reverb G2 VR Headset Setup (Microsoft Store) are not needed and will not function.
+
+You **don't need** to uninstall the above in order to use Oasis.
+
+1) Install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
+
+2) If you are running Windows 11 23H2, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis.
+
+3) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
+
+4) Pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+
+5) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+
+You may now start SteamVR, and you will be prompted to complete the Room Setup.
