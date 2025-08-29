@@ -25,16 +25,20 @@ Before you get started, it is important to understand the following:
 - **OpenXR (and OpenXR Tools) for Windows Mixed Reality** (Microsoft store) is not needed and will not do anything.
 - Headset companion apps, such as the Mixed Reality Headset or HP Reverb G2 VR Headset Setup (Microsoft Store) are not needed and will not function.
 
-You **don't need** to uninstall the above in order to use Oasis.
+You **don't need** to uninstall the above in order to use Oasis. You will need to install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
 
-1) Install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
+Then it is 5 simple steps:
 
-2) If you are running Windows 11 23H2, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis.
+1) If you are running Windows 11 23H2, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis.
 
-3) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
+2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
-4) Pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+3) Pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
-5) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+4) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+
+5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
 You may now start SteamVR, and you will be prompted to complete the Room Setup.
+
+The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` folder as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
