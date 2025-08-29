@@ -2,7 +2,7 @@
 
 If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds! This issue may also happen if some corruption happens during the initial set-up process.
 
-<u>There is a very easy remedy</u>: Follow [[Troubleshooting Guide#clearing-environment-data]] to clear out the bogus data!
+<u>There is a very easy remedy</u>: This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup.
 
 # Bluetooth limitations
 
@@ -20,6 +20,10 @@ If you don't plan on using your motion controllers, you are also fine, Oasis wil
 The original Mixed Reality Portal had what we call an "OOBE" (pronounced "ooo-bee"), or Out-Of-Box Experience. That was the phase during which you had to follow the tutorial, look around and aim at things. This phase was actually important to give a chance to the Mixed Reality driver to learn about your room as you followed the steps.
 
 With SteamVR there is no such thing. When you first run the Oasis driver, it is highly encouraged that you take a moment look around the room to give a chance to the driver to learn about the room, and only then (after a minute or so of looking around), you shall proceed with the SteamVR "Room Setup", where you can calibrate your starting position, height, and create room boundaries.
+
+# View is slightly tilted
+
+This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup.
 
 # Cross-eye effect, uncomfortable display
 
