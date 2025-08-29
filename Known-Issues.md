@@ -23,7 +23,7 @@ With SteamVR there is no such thing. When you first run the Oasis driver, it is 
 
 # Cross-eye effect, uncomfortable display
 
-This is a serious issue, which we have only been able to reproduce on 1 unit out of 10 so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time,
+This is a serious issue, which we have only been able to reproduce on 1 unit out of 10 so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
 
 # Passthrough camera orientation is incorrect
 
@@ -35,4 +35,4 @@ This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY button
 
 # Cannot complete eye tracking calibration
 
-Thos affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
+This affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
