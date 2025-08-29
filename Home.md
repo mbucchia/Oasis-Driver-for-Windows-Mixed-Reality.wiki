@@ -38,7 +38,7 @@ Then it is 5 simple steps:
 
 4) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
 
-    The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. Please follow [these instructions](../wiki/Using-with-older-versions-of-Windows).
+    The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. This means you missed step 1) above.
 
 5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
