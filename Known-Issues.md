@@ -4,6 +4,10 @@ If your machine was upgraded from a version of Windows with the Mixed Reality Po
 
 <u>There is a very easy remedy</u>: This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup.
 
+# Unlock procedure is stuck
+
+The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". There is no known solution at this time.
+
 # Bluetooth limitations
 
 Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. Instead, Oasis will require that you use Windows Bluetooth in order to pair your motion controllers.
@@ -27,7 +31,11 @@ This happens sometimes at first run when the tracking doesn't do a good job at l
 
 # Cross-eye effect, uncomfortable display
 
-This is a serious issue, which we have only been able to reproduce on 1 unit out of 10 so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+This is a serious issue, which we have only been able to reproduce on 3 units so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+
+# Blacklines visible in the middle of the display
+
+On very few units (1 so far), the factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR.
 
 # Passthrough camera orientation is incorrect
 
