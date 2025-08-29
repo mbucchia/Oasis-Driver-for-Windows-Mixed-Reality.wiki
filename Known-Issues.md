@@ -35,7 +35,7 @@ This is a serious issue, which we have only been able to reproduce on 3 units so
 
 # Blacklines visible in the middle of the display
 
-On very few units (1 so far), the factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR.
+This affects only some HP Reverb G2 units. The factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR.
 
 # Passthrough camera orientation is incorrect
 
