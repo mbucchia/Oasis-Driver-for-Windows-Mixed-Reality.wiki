@@ -1,4 +1,4 @@
-It is possible to use Oasis Driver for Windows Mixed Reality with Window 11 pre-24H2 or even Windows 10.
+It is possible to use Oasis Driver for Windows Mixed Reality with Window 11 23H2.
 
 **NOTE THAT THE DEVELOPER WILL ONLY PROVIDE SUPPORT IF YOU ARE ON THE LATEST VERSION OF WINDOWS 11.**
 
