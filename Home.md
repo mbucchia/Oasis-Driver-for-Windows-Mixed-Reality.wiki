@@ -39,6 +39,4 @@ Then it is 5 simple steps:
 
 5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
-You may now start SteamVR, and you will be prompted to complete the Room Setup.
-
 The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` folder as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
