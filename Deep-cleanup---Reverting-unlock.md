@@ -19,3 +19,9 @@ Find the folder named `WindowsHolographicDevices` and delete it.
 # SteamVR
 
 Uninstall the "Oasis Driver for Windows Mixed Reality". There are no global settings left after that.
+
+# Device Manager
+
+If you disabled the Mixed Reality device manually, remember to re-enable it (same as below but click "Enable device" instead):
+
+![image](https://github.com/user-attachments/assets/5447b401-d0ea-4ca7-8996-a6e2e7dbc536)
