@@ -25,3 +25,7 @@ This procedure is necessary in order to make your headset and motion controllers
 
 6) You are done!
   ![image](https://github.com/user-attachments/assets/c3e79156-1d7b-411f-8652-3fdd3957a699)
+
+# Unexpected error while opening MR USB device: 6
+
+This means Mixed Reality Portal (on older Windows 11) is interfering. Please follow [these instructions](../wiki/Using-with-older-versions-of-Windows).
