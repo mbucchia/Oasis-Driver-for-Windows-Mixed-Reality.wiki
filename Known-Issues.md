@@ -1,6 +1,6 @@
 # Recurring crash and Environment Data
 
-If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds!!
+If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds! This issue may also happen if some corruption happens during the initial set-up process.
 
 <u>There is a very easy remedy</u>: Follow [[Troubleshooting Guide#clearing-environment-data]] to clear out the bogus data!
 
@@ -28,6 +28,10 @@ This is a serious issue, which we have only been able to reproduce on 1 unit out
 # Passthrough camera orientation is incorrect
 
 This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). There is no fix at this time, but it will be addressed in a later version.
+
+# Navigation in the dashboard doesn't use the joystick left/right
+
+This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY buttons). In the dashboard, the joystick cannot be used to scroll left and right. This issue already existed in the original Windows Mixed Reality for SteamVR driver. You can use the Trigger to "grab" and scroll left and right.
 
 # Cannot complete eye tracking calibration
 
