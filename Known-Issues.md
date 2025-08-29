@@ -48,3 +48,7 @@ This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY button
 # Cannot complete eye tracking calibration
 
 This affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
+
+# No audio
+
+This issue affects the HP Reverb G1. There is a documented workaround here: https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/issues/7#issuecomment-3238724329.
