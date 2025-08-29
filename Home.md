@@ -8,6 +8,7 @@
 
 If you are here, then you are most likely looking for one of the following things:
 
+- **QUICKSTART INSTRUCTIONS DIRECTLY BELOW**.
 - Detailed instructions to run the [[Procedure to unlock headset and controllers for Oasis]].
 - Documentation for the various [[Settings]] for the driver.
 - You are having issues and need to run through the [[Troubleshooting Guide]].
