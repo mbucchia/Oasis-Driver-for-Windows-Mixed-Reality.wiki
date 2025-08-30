@@ -10,6 +10,7 @@ Making sure your configuration is supported:
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
 - **The "Oasis Driver for Windows Mixed Reality" application in Steam is up-to-date.** Developer does not provide support for older versions of the application.
 - **SteamVR is up-to-date.** If running the SteamVR Beta, please opt-out of the Beta and try with the stable version.
+- **My headset's USB is connected through USB 3.0.** If you don't use USB 3.0 your controllers will not be tracking!
 - **Take a look at the [[Known Issues]].** Some issues are already documented and being worked on. Please use patience.
 
 Quick steps that resolve 99% of the issues:
