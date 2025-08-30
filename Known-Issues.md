@@ -6,7 +6,7 @@ If your machine was upgraded from a version of Windows with the Mixed Reality Po
 
 # Unlock procedure is stuck
 
-The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". There is no known solution at this time.
+The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". There is no known solution at this time, however for several users, this issue was simply caused by a defective cable or headset (and it unclear whether that was the problem for all users).
 
 # Bluetooth limitations
 
