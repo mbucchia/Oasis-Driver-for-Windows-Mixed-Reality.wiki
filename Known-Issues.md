@@ -25,13 +25,12 @@ The original Mixed Reality Portal had what we call an "OOBE" (pronounced "ooo-be
 
 With SteamVR there is no such thing. When you first run the Oasis driver, it is highly encouraged that you take a moment look around the room to give a chance to the driver to learn about the room, and only then (after a minute or so of looking around), you shall proceed with the SteamVR "Room Setup", where you can calibrate your starting position, height, and create room boundaries.
 
-# View is slightly tilted
-
-This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup.
-
 # Cross-eye effect, uncomfortable display
 
-This is a serious issue, which we have only been able to reproduce on ~10 units so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+This is a serious issue, which has been reported by about 2% of the users so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+# View is slightly tilted
+
+This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup..
 
 # Blacklines visible in the middle of the display
 
