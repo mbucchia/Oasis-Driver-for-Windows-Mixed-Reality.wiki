@@ -31,7 +31,7 @@ This happens sometimes at first run when the tracking doesn't do a good job at l
 
 # Cross-eye effect, uncomfortable display
 
-This is a serious issue, which we have only been able to reproduce on 3 units so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+This is a serious issue, which we have only been able to reproduce on ~10 units so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
 
 # Blacklines visible in the middle of the display
 
