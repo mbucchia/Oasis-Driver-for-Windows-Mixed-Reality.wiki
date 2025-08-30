@@ -32,9 +32,13 @@ Following certain types of crashes, SteamVR may disable drivers in order to ensu
 
 # Clearing Environment Data
 
+## 1st attempt
+
 When first moving from the Mixed Reality Portal to Oasis Driver for Windows Mixed Reality, some data may be incorrect carried over. This may lead to a recurring crash shortly after opening SteamVR. To eliminate this issue, open SteamVR's Settings, then under "Windows Mixed Reality", set "Clear Environment Data" to "Clear on next start". Restart SteamVR to complete the operation. Complete SteamVR Room Setup. 
 
 ![image](https://github.com/user-attachments/assets/9cc758cd-ff4e-4eb1-bed8-27767dd41754)
+
+## 2nd attempt
 
 If that still doesn't solve the issue, you may have to manually delete some files. Make sure SteamVR is shut down. Open a File Explorer window, then type `C:\ProgramData` in the navigation bar. Note that this folder is typically hidden by Windows, therefore you must type in the full name to enter it.
 
