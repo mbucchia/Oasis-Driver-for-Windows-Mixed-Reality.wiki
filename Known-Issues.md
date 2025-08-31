@@ -36,6 +36,7 @@ With SteamVR there is no such thing. When you first run the Oasis driver, it is 
 # Cross-eye effect, uncomfortable display
 
 This is a serious issue, which has been reported by about 2% of the users so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+
 # View is slightly tilted
 
 This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup..
@@ -56,6 +57,6 @@ This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY button
 
 This affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
 
-# No audio [UPCOMING FIX]
+# No audio [FIX STAGED FOR RELEASE]
 
-This issue affects the HP Reverb G1. There is a documented workaround here: https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/issues/7#issuecomment-3238724329.
+There is a documented workaround here: https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/issues/7#issuecomment-3238724329.
