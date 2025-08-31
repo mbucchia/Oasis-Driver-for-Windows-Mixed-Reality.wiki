@@ -8,6 +8,14 @@ If your machine was upgraded from a version of Windows with the Mixed Reality Po
 
 The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". There is no known solution at this time, however for several users, this issue was simply caused by a defective cable or headset (and it unclear whether that was the problem for all users).
 
+# Driver does not load when set to 60 Hz
+
+Unsure what is causing this for some people.
+
+Close SteamVR entirely, then editing file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`.
+
+Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
+
 # Bluetooth limitations
 
 Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. Instead, Oasis will require that you use Windows Bluetooth in order to pair your motion controllers.
@@ -48,6 +56,6 @@ This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY button
 
 This affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
 
-# No audio
+# No audio [UPCOMING FIX]
 
 This issue affects the HP Reverb G1. There is a documented workaround here: https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/issues/7#issuecomment-3238724329.
