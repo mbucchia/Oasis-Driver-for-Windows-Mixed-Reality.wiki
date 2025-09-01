@@ -16,6 +16,12 @@ Close SteamVR entirely, then editing file `C:\Program Files (x86)\Steam\config\s
 
 Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
 
+# Some applications (primarily OpenXR) get stuck at the loading screen, but show up on the monitor
+
+This seems to happen if the proximity sensor (presence detection) on your headset is defective or flaky.
+
+In SteamVR Settings, Video, toggle OFF the setting "Pause VR when headset is idle".
+
 # Bluetooth limitations
 
 Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. Instead, Oasis will require that you use Windows Bluetooth in order to pair your motion controllers.
