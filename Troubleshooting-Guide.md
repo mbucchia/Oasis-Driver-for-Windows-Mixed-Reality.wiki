@@ -24,6 +24,10 @@ Quick steps that resolve 99% of the issues:
 
 The [Steam discussions forum](https://steamcommunity.com/app/3824490/discussions/0/) should be filled with other users sharing their experience, and sometimes provide effective solutions to common issues.
 
+# Check your cabling
+
+**9 issue out of 10 is resolved by fixing a connection issue (eg: try a different USB).**
+
 # Making sure the Oasis driver is enabled
 
 Following certain types of crashes, SteamVR may disable drivers in order to ensure "Safe Mode". Make sure that the "oasis" Add-on is turned On in SteamVR's Settings, under "Startup/Shutdown", and "Manage Add-Ons". If "Manage Add-Ons" is not visible, try enabling "Advanced Settings" in the bottom-left corner.
