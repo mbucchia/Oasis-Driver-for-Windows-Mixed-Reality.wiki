@@ -2,25 +2,25 @@
 
 If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds! This issue may also happen if some corruption happens during the initial set-up process.
 
-<u>There is a very easy remedy</u>: This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup.
+This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete a folder manually, then re-running the Room Setup.
 
 # Unlock procedure is stuck
 
-The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". There is no known solution at this time, however for several users, this issue was simply caused by a defective cable or headset (and it unclear whether that was the problem for all users).
+The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". This issue has two main causes:
+- Bad connection (sometimes USB, but mostly HDMI/DP) to the headset. Please try different USB port and display ports. Try removing hubs or adapters.
+- Hybrid GPU (laptop). Make sure to change your laptop settings to use the "high performance" GPU for Oasis.
 
-# Driver does not load when set to 60 Hz
+# Cross-eye effect, uncomfortable display
 
-Unsure what is causing this for some people.
+The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). Use the SteamVR Settings -> Windows Mixed Reality -> Distortion Correction Right (Preferred) slider and slowly adjust the value until the issue disappears.
 
-Close SteamVR entirely, then editing file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`.
+# Lines or triangle visible in the middle of the display
 
-Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
+This affects only some HP Reverb G2 units. The factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR in order to see this option.
 
-# Some applications (primarily OpenXR) get stuck at the loading screen, but show up on the monitor [FIX STAGED FOR RELEASE]
+# Passthrough camera orientation is incorrect
 
-This seems to happen if the proximity sensor (presence detection) on your headset is defective or flaky.
-
-In SteamVR Settings, Video, toggle OFF the setting "Pause VR when headset is idle".
+This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). There is no fix at this time, but it will be addressed in a later version.
 
 # Bluetooth limitations
 
@@ -39,21 +39,17 @@ The original Mixed Reality Portal had what we call an "OOBE" (pronounced "ooo-be
 
 With SteamVR there is no such thing. When you first run the Oasis driver, it is highly encouraged that you take a moment look around the room to give a chance to the driver to learn about the room, and only then (after a minute or so of looking around), you shall proceed with the SteamVR "Room Setup", where you can calibrate your starting position, height, and create room boundaries.
 
-# Cross-eye effect, uncomfortable display [FIX STAGED FOR RELEASE]
+# Driver does not load when set to 60 Hz
 
-This is a serious issue, which has been reported by about 2% of the users so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
+Unsure what is causing this for some people.
+
+Close SteamVR entirely, then editing file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`.
+
+Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
 
 # View is slightly tilted
 
 This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup..
-
-# Blacklines visible in the middle of the display
-
-This affects only some HP Reverb G2 units. The factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR.
-
-# Passthrough camera orientation is incorrect
-
-This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). There is no fix at this time, but it will be addressed in a later version.
 
 # Navigation in the dashboard doesn't use the joystick left/right
 
@@ -62,7 +58,3 @@ This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY button
 # Cannot complete eye tracking calibration
 
 This affects only HP Reverb G2 Omnicept. The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure. Eye tracking is still functional in uncalibrated mode. There is no fix at this time, but it will be addressed in a later version.
-
-# No audio [FIX STAGED FOR RELEASE]
-
-There is a documented workaround here: https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/issues/7#issuecomment-3238724329.
