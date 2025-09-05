@@ -16,7 +16,7 @@ Close SteamVR entirely, then editing file `C:\Program Files (x86)\Steam\config\s
 
 Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
 
-# Some applications (primarily OpenXR) get stuck at the loading screen, but show up on the monitor
+# Some applications (primarily OpenXR) get stuck at the loading screen, but show up on the monitor [FIX STAGED FOR RELEASE]
 
 This seems to happen if the proximity sensor (presence detection) on your headset is defective or flaky.
 
@@ -39,7 +39,7 @@ The original Mixed Reality Portal had what we call an "OOBE" (pronounced "ooo-be
 
 With SteamVR there is no such thing. When you first run the Oasis driver, it is highly encouraged that you take a moment look around the room to give a chance to the driver to learn about the room, and only then (after a minute or so of looking around), you shall proceed with the SteamVR "Room Setup", where you can calibrate your starting position, height, and create room boundaries.
 
-# Cross-eye effect, uncomfortable display
+# Cross-eye effect, uncomfortable display [FIX STAGED FOR RELEASE]
 
 This is a serious issue, which has been reported by about 2% of the users so far. The distortion does not appear correct, causing a convergence issue for the user (and some discomfort). There is no fix at this time.
 
