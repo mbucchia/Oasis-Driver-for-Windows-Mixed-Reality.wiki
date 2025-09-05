@@ -12,11 +12,11 @@ Yes.
 
 ### <u>Does it work with Windows 10 or versions of Windows 11 older than 24H2?</u>
 
-Yes.
+**This configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest". Use at your own risk.
 
-**However this configuration is not supported**. You will not receive technical support for any version of Windows that isn't Windows 11 "Latest".
+I cannot stop you from running this configuration, so here are some best practices when [[Using with older versions of Windows]], but again **do not bug the developer with support questions** for this configuration.
 
-You can still try [[Using with older versions of Windows]], but again **do not bug the developer with support questions** for this configuration.
+Do not leave negative reviews because you are unable to meet the minimum requirements - that is YOUR problem, not mine.
 
 ### <u>Does it work with Linux and derivatives?</u>
 
@@ -40,6 +40,8 @@ AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the heads
 
 **This is not anything I can fix myself.**
 
+Do not leave negative reviews because you are unable to meet the minimum requirements - that is YOUR problem, not mine.
+
 ### <u>I have an AMD graphics cards, why are you doing this to me?</u>
 
 **I am not doing anything to you - AMD is.**
@@ -56,6 +58,8 @@ AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the heads
 No.
 
 SteamVR does not have low-level access to Intel "Direct Mode".
+
+Do not leave negative reviews because you are unable to meet the minimum requirements - that is YOUR problem, not mine.
 
 **This is not anything I can fix myself.**
 
