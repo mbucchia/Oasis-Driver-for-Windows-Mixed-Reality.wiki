@@ -18,6 +18,8 @@ The distortion does not appear correct, causing a convergence issue for the user
 
 This affects only some HP Reverb G2 units. The factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR in order to see this option.
 
+  <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/9c9c2771-c65d-4503-8ab5-9223da493bbb" />
+
 # Passthrough camera orientation is incorrect
 
 This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). There is no fix at this time, but it will be addressed in a later version.
