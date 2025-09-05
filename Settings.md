@@ -2,19 +2,27 @@ Settings are available through the SteamVR Settings menu, under the Windows Mixe
 
 # Basic Settings
 
-![image](https://github.com/user-attachments/assets/351202a0-bae9-412b-8bd4-5aed6797743d)
+<img width="804" height="543" alt="image" src="https://github.com/user-attachments/assets/baed6d94-9919-4d92-8e4f-dcd7ff2622a5" />
 
 ## Clear Environment Data
 
 This option can be used to reset the spatial tracking data, similar to the option with the same name under the original Windows Mixed Reality implementation. This option shall be used when experiencing issues with tracking or when making significant alterations to the room environment (eg: changing orientation of the desk, moving furnitures). **This option requires restarting SteamVR.**
 
-## Turn off controllers on exit
+## Turn Off Controllers on Exit
 
 This convenience option can be used to extend the duration before the controllers will shut themselves down after exiting SteamVR. The controllers will eventually turn off due to inactivity, even when this option is set to No.
 
 ## Brightness
 
 This option allows overriding the brightness via software gamma correction.
+
+## Use Proximity Sensor (Presence)
+
+This option enables passing "user presence" to applications (whether the user is wearing the headset). Some applications may use the user presence to automatically pause the game or for certain gameplay elements. **This option requires restarting SteamVR.**
+
+## Distortion Correction Right (Preferred)
+
+This option allow the user to manually correct "cross-eye" distortion issue or incorrect "eye height" issue. Slowly adjust the value until your vision and comfort improve.
 
 ## Use Eye Tracking
 
@@ -24,13 +32,15 @@ This option - **only useful with HP Reverb G2 Omnicept** - can be used to turn o
 
 **These settings are for expert users. Do not modify them if unsure. Do not blindly follow online videos and tutorials.**
 
-![image](https://github.com/user-attachments/assets/fb405742-975f-4bae-b2b7-72228a401c92)
-
 To unlock the settings, you must toggle "Advanced Settings" to "Show" in the bottom left corner.
 
 ## Emulate Oculus Touch Controller
 
 This option can be used with games that do not support the Windows Mixed Reality motion controller buttons. It forces SteamVR to show your motion controllers as if they were Oculus Touch controllers (widely supported). On first generation Windows Mixed Reality controllers (with a trackpad), clicking on the left side of the trackpad simulates a press of the B/Y button, and clicking on the right side of the trackpad simulates a press of the A/X button. **This option requires restarting SteamVR.**
+
+## Vibration Strength
+
+This option lets the user attenuate the motion controller haptics (vibration) effects.
 
 ## Color Correction Mode - Advanced
 
@@ -47,3 +57,15 @@ This option can be used to turn off the hidden area mesh (masked off region that
 ## Hidden Area Mesh Scale
 
 This option is only visible when "Use Hidden Area Mesh" is set to Yes. It can be used to shrink or enlarge the size of the hidden area mesh, for example when using a non-standard FOV gasket with your headset. **This option requires restarting SteamVR.**
+
+## IPD Adjustment
+
+This option allows the user to specify an Inter-Pupil Distance manually in order to improve perception (such as the "world scale").
+
+## Chromatic Aberration Correction
+
+This option can be used to alter the chromatic correction per channel, as described in [this tutorial](https://www.mtbs3d.com/articles/editorial/22920-guide-how-to-test-and-fix-chromatic-aberration-on-wmr-vr-headsets.html).
+
+## Distortion Correction Left
+
+This option mirrors the "Distortion Correction Right (Preferred)" option. It is used for advanced control when attempting to correct cross-eye or eye height issues.
