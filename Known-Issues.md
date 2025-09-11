@@ -22,7 +22,7 @@ This affects only some HP Reverb G2 units. The factory calibrations trigger a bu
 
 # Passthrough camera orientation is incorrect
 
-This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). There is no fix at this time, but it will be addressed in a later version.
+This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). Please use [[Settings]] "Rotate Passthrough Cameras (HP Reverb G2 v2)" to correct the issue.
 
 # Bluetooth limitations
 
