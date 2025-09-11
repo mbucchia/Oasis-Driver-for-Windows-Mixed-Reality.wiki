@@ -20,6 +20,10 @@ This option allows overriding the brightness via software gamma correction.
 
 This option enables passing "user presence" to applications (whether the user is wearing the headset). Some applications may use the user presence to automatically pause the game or for certain gameplay elements. **This option requires restarting SteamVR.**
 
+## Rotate Passthrough Cameras (HP Reverb G2 v2)
+
+This option lets you correct the camera orientation when using SteamVR passthrough camera with an HP Reverb G2 v2. **This option requires restarting SteamVR.**
+
 ## Distortion Correction Right (Preferred)
 
 This option allow the user to manually correct "cross-eye" distortion issue or incorrect "eye height" issue. Slowly adjust the value until your vision and comfort improve.
