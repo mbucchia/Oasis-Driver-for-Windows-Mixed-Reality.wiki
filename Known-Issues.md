@@ -24,7 +24,7 @@ This affects only some HP Reverb G2 units. The factory calibrations trigger a bu
 
 This affects only late HP Reverb G2 v2 units. The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees). Please use [[Settings]] "Rotate Passthrough Cameras (HP Reverb G2 v2)" to correct the issue.
 
-# Bluetooth limitations
+# Bluetooth limitations [NEW FEATURE IN PROGRESS]
 
 Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. Instead, Oasis will require that you use Windows Bluetooth in order to pair your motion controllers.
 
