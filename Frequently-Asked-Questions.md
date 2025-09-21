@@ -36,7 +36,7 @@ Yes.
 
 Partially, using the [preview branch](https://store.steampowered.com/news/app/3824490/view/497207097933432700).
 
-Starting AMD Adrenalin 25.9.2, the driver can be used with AMD GPUs **with some of the Windows Mixed Reality headsets**. In particular, HP headsets (Reverb or Reverb G2) DO NOT WORK because of a [crash inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F).
+Starting AMD Adrenalin 25.9.2, the driver can be used with AMD GPUs **with some of the Windows Mixed Reality headsets**. In particular, HP Reverb G1 DOES NOT WORK because of a [crash inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F). So far, the HP Reverb G2, Samsung Odyssey and Acer AH101 have been reported to work.
 
 Hopefully, AMD can address this driver crash in the future.
 
