@@ -34,24 +34,11 @@ Yes.
 
 ### <u>Does it work with AMD graphics cards?</u>
 
-No.
+Partially, using the [preview branch](https://store.steampowered.com/news/app/3824490/view/497207097933432700).
 
-AMD's LiquidVR "Direct-to-Display" currently does not let SteamVR open the headset for output.
+Starting AMD Adrenalin 25.9.2, the driver can be used with AMD GPUs **with some of the Windows Mixed Reality headsets**. In particular, HP headsets (Reverb or Reverb G2) DO NOT WORK because of a [crash inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F).
 
-**This is not anything I can fix myself.**
-
-Do not leave negative reviews because you are unable to meet the minimum requirements - that is YOUR problem, not mine.
-
-### <u>I have an AMD graphics cards, why are you doing this to me?</u>
-
-**I am not doing anything to you - AMD is.**
-
-- AMD does not allow EDID overrides, a limitation of their driver that has been documented by many users since 2020 (here's [an example](https://community.amd.com/t5/pc-drivers-software/bug-edid-override-is-unused-with-mst/m-p/457537)).
-- AMD's Direct-to-Display LiquidVR - the tools used by Valve to open your headset's display for SteamVR native drivers - has been dead technology for over 7 years. AMD was never serious about supporting it, and they have no developers maintaining it and no proper tech support for it.
-- AMD graphics card did work with Microsoft's Mixed Reality Portal, but that is only because it used a completely different rendering method, that is not available for Oasis to use. Instead, Oasis being a SteamVR native driver, it must use the LiquidVR method implemented by Valve.
-- AMD has had a version of my Oasis driver since 6/30/2025, and they elected to not look into it.
-
-**I have provided AMD with all the technical details that they need in order to make Oasis work on AMD graphics card.** It is their choice to support/not support this project and to support/not support their VR customers who have bought their graphics card. Redirect your questions/complaints/thoughts to them, because there is nothing I can do about it.
+Hopefully, AMD can address this driver crash in the future.
 
 ### <u>Does it work with Intel graphics cards?</u>
 
