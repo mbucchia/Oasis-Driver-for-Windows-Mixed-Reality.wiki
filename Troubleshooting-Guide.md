@@ -5,7 +5,8 @@
 Making sure your configuration is supported:
 
 - **My headset is a Windows Mixed Reality headset [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).** Oasis does not work on non-WMR headsets.
-- <u>**My computer is equipped with an Nvidia graphics card.** Oasis does not support other graphics cards.</u>
+- **My computer is equipped with an Nvidia or AMD graphics card.** Oasis does not support Intel graphic cards.</u>
+  - As of writing (9/20), [HP Reverb and HP Reverb G2 are not supported on AMD](https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki/Frequently-Asked-Questions#does-it-work-with-amd-graphics-cards).
 - **My computer runs the latest Windows 11.** Developer does not provide support for non-current versions of Windows.
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
 - **The "Oasis Driver for Windows Mixed Reality" application in Steam is up-to-date.** Developer does not provide support for older versions of the application.
