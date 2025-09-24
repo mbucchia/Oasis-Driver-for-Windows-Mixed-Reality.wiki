@@ -40,6 +40,8 @@ Starting AMD Adrenalin 25.9.2, the driver can be used with AMD GPUs **with some 
 
 Hopefully, AMD can address this driver crash in the future.
 
+Note: WINDOWS 11 24H2 & UP IS REQUIRED (CONSTRAINT OF THE 25.9.2 DRIVER)
+
 ### <u>Does it work with Intel graphics cards?</u>
 
 No.
