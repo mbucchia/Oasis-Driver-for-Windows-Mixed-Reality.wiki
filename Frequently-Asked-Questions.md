@@ -24,9 +24,7 @@ No.
 
 ### <u>Which headset can I use?</u>
 
-It _should_ work with any Windows Mixed Reality headset, which are [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).
-
-I have personally tested with the Acer AH101, Samsung Odyssey, HP Reverb G1 and HP Reverb G2. I have tested all 3 variants of motion controllers, the original controller, the Samsung controller, and the HP Reverb G2 controller.
+It works with any Windows Mixed Reality headset, which are [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).
 
 ### <u>Does it work with NVIDIA graphics cards?</u>
 
@@ -36,7 +34,10 @@ Yes.
 
 Yes, but with some limitations.
 
-Starting AMD Adrenalin 25.9.2 and when using exclusively Windows 11 24H2 & up, the driver can be used with AMD GPUs **with some of the Windows Mixed Reality headsets**. In particular, HP Reverb G1 DOES NOT WORK because of a [crash inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F). Other headsets have been reported to work.
+Starting AMD Adrenalin 25.9.2 and when using exclusively Windows 11 24H2 & up, Oasis can be used with AMD GPUs.
+
+- HP Reverb G1 does not work because of an [issue inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F). Other headsets have been reported to work.
+- 60Hz mode is not available because the AMD driver does not advertise it.
 
 ### <u>Does it work with Intel graphics cards?</u>
 
