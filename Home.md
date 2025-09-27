@@ -20,6 +20,8 @@ If you are here, then you are most likely looking for one of the following thing
 
 # Quickstart
 
+## Prerequisites
+
 Before you get started, it is important to understand the following:
 - **Mixed Reality Portal** is not needed and will not do anything.
 - **Windows Mixed Reality for SteamVR** (Steam store) is not needed and will not do anything.
@@ -28,7 +30,17 @@ Before you get started, it is important to understand the following:
 
 You **don't need** to uninstall the above in order to use Oasis. You will need to install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
 
-Then it is 5 simple steps:
+The combination of GPU/drivers/Windows version can be a bit complex, below is a table to help understand what is supported.
+
+- **Always use the latest stable driver for your GPU.** For example, Oasis only works with AMD Adrenaline 25.9.2 & up.
+
+| | Windows 10 | Windows 11<br>(23H2 & below) | Windows 11<br>(24H2 & above) | Notes |
+| ---: | :-: | :-: | :-: | --- |
+| Nvidia GPU | ❌ | ✅ | ✅ | On Windows 10, Nvidia GPUs will often crash due to a WDDM issue |
+| AMD GPU | ❌ | ❌ | ✅ | -  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- HP Reverb G1 is not supported<br>- 60Hz mode is not supported |
+| Intel GPU | ❌ | ❌ | ❌ | Neither Intel drivers nor SteamVR have sufficient capabilities to support Oasis |
+
+## Installation procedure
 
 1) If you are running Windows 11 23H2, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis.
 
