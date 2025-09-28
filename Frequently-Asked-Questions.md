@@ -43,12 +43,6 @@ Starting AMD Adrenalin 25.9.2 and when using exclusively Windows 11 24H2 & up, O
 
 No.
 
-SteamVR does not have low-level access to Intel "Direct Mode".
-
-Do not leave negative reviews because you are unable to meet the minimum requirements - that is YOUR problem, not mine.
-
-**This is not anything I can fix myself.**
-
 ### <u>Do I need to install anything else?</u>
 
 No.
