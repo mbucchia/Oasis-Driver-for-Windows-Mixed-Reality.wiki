@@ -38,7 +38,7 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 | ---: | :-: | :-: | :-: | --- |
 | Nvidia GPU | ❌ | ✅ | ✅ | On Windows 10, Nvidia GPUs will often crash due to a WDDM issue |
 | AMD GPU | ❌ | ❌ | ✅ | -  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- HP Reverb G1 is not supported<br>- 60Hz mode is not supported |
-| Intel GPU | ❌ | ❌ | ❌ | Neither Intel drivers nor SteamVR have sufficient capabilities to support Oasis |
+| Intel GPU | ❌ | ❌ | ❌ | |
 
 ## Installation procedure
 
