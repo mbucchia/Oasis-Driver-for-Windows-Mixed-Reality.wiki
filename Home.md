@@ -32,12 +32,12 @@ You **don't need** to uninstall the above in order to use Oasis. You will need t
 
 The combination of GPU/drivers/Windows version can be a bit complex, below is a table to help understand what is supported.
 
-- **Always use the latest stable driver for your GPU.** For example, Oasis only works with AMD Adrenaline 25.9.2 & up.
+- **Always use the latest stable driver for your GPU.** For example, Oasis only works with AMD Adrenalin 25.9.2. Note that AMD Adrenalin RC driver 25.10 do not work.
 
 | | Windows 10 | Windows 11<br>(23H2 & below) | Windows 11<br>(24H2 & above) | Notes |
 | ---: | :-: | :-: | :-: | --- |
 | Nvidia GPU | ❌ | ✅ | ✅ | On Windows 10, Nvidia GPUs will often crash due to a WDDM issue |
-| AMD GPU | ❌ | ❌ | ✅ | -  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- HP Reverb G1 is not supported<br>- 60Hz mode is not supported |
+| AMD GPU | ❌ | ❌ | ✅ | -  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- 60Hz mode is not supported |
 | Intel GPU | ❌ | ❌ | ❌ | |
 
 ## Installation procedure
