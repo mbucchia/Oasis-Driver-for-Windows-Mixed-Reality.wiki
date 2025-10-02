@@ -152,7 +152,7 @@ This happens sometimes at first run when the tracking doesn't do a good job at l
 
 # Controllers
 
-## Traking quality is poor, jittery
+## Tracking quality is poor, jittery
 
 <u>**Problem**</u>
 
@@ -170,17 +170,47 @@ Oasis does not support the built-in Bluetooth interface that was included with t
 
 <u>**Problem**</u>
 
+Most often, this issue is caused by poor Bluetooth. In some cases, it may be caused by a bad motion controllers cache.
+
+Make sure you have re-run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis), as it fixes the most common issues.
+
 <u>**Workaround**</u>
 
+Exit SteamVR.
+
+Open the folder in File Explorer: `%LocalAppData%\Microsoft\Windows\MotionController`. There should be two folders: `Calibration` and `FirmwareVersion`.
+
+Delete `Calibration`.
+
 <u>**Solution**</u>
+
+Under investigation. Will likely add the workaround above to the unlock procedure automatically.
+
+## Controller is detected by SteamVR, buttons work, but not tracking
+
+<u>**Problem**</u>
+
+SteamVR detects your controller, and the buttons/vibration work, however the controllers never appear.
+
+<u>**Solution**</u>
+
+This issue is caused by the USB connection to the headset not running at USB 3.0 speed. Check your USB port or USB hub, remove/replace any extension cable or adapters.
 
 ## Game does not receive button inputs
 
 <u>**Problem**</u>
 
+Controller is detected, but does not appear correctly (eg: wrong controller model in game) or cannot perform interactions with the buttons.
+
 <u>**Workaround**</u>
 
+Try using the emulation mode by toggling  _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> [_Emulate Touch Controllers_](../wiki/Settings#emulate-oculus-touch-controller).
+
+Try using community bindings through the _SteamVR Settings_ -> _Controllers_ control panel.
+
 <u>**Solution**</u>
+
+Under investigation. Some games (like Resonite) could receive better compatibility if Oasis "looked" more like the previous Windows Mixed Reality for SteamVR driver.
 
 ## Navigation in the dashboard doesn't use the joystick left/right
 
@@ -206,7 +236,7 @@ The passthrough cameras are incorrectly being displayed side-ways (rotated by 90
 
 <u>**Workaround**</u>
 
-Please use _SteamVR Settings_ -> _Windows Mixed Reality_ -> _Rotate Passthrough Cameras (HP Reverb G2 v2)_ to correct the issue.
+Please use _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Rotate Passthrough Cameras (HP Reverb G2 v2)_](wiki/Settings#rotate-passthrough-cameras-hp-reverb-g2-v2) to correct the issue.
 
 <u>**Solution**</u>
 
