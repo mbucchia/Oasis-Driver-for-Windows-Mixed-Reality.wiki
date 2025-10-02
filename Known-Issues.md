@@ -10,7 +10,7 @@ If your machine was upgraded from a version of Windows with the Mixed Reality Po
 
 <u>**Workaround**</u>
 
-This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete a folder manually, then re-running the Room Setup.
+This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete the `WindowsHolographicDevices` folder manually, then re-run the [Room Setup](../wiki/Setting-up-tracking).
 
 <u>**Solution**</u>
 
@@ -48,7 +48,7 @@ On a minority number of units, due to specific factory calibrations, the stereos
 
 <u>**Workaround**</u>
 
-Use the _SteamVR Settings_ -> _Windows Mixed Reality_ -> _Distortion Correction Right (Preferred)_ slider and slowly adjust the value until the issue disappears.
+Use the _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Distortion Correction Right (Preferred)_](../wiki/Settings#distortion-correction-right-preferred) slider and slowly adjust the value until the issue disappears.
 
 This workaround is effective for most users, but not all.
 
@@ -64,7 +64,7 @@ On a minority number of units, due to specific factory calibrations, lines or tr
 
 <u>**Workaround**</u>
 
-This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> _Use Hidden Area Mesh_ -> _Off_.
+This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> [_Use Hidden Area Mesh_](../wiki/Settings#use-hidden-area-mesh) -> _Off_.
 
 <u>**Solution**</u>
 
@@ -80,7 +80,7 @@ StreamVR crashes at startup or fails to initialize the display when 60Hz mode is
 
 <u>**Workaround**</u>
 
-Switch the refresh rate to 90Hz for SteamVR to start, then the refresh rate can be changed (without a restart) to 60Hz.
+Switch the refresh rate in _SteamVR Settings_ -> _General_ to 90Hz for SteamVR to start, then the refresh rate can be changed (without a restart) to 60Hz.
 
 If the setting is not accessible from _SteamVR Settings_, try manually unsetting it: close SteamVR entirely, then edit file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`. Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
 
@@ -96,7 +96,7 @@ There is a visible tear of the screen, where one part of the screen seems to "la
 
 <u>**Workaround**</u>
 
-Switch the refresh rate to 60Hz.
+Switch the refresh rate to 60Hz in _SteamVR Settings_ -> _General_.
 
 <u>**Solution**</u>
 
@@ -124,7 +124,7 @@ The view in the headset is too high or too low, not matching my actual height.
 
 <u>**Solution**</u>
 
-Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_. Now perform the Room Setup procedure. When asked to calibrate height, lay the headset flat on the floor, enter 0cm/0in height, and press _Calibrate_.
+Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_ (this part is critical, as it forces the driver to acquire a valid room anchor). Now perform the [Room Setup](../wiki/Setting-up-tracking) procedure. When asked to calibrate height, lay the headset flat on the floor, enter 0cm/0in height, and press _Calibrate_.
 
 ## Headset is occasionally "teleported"
 
@@ -134,7 +134,7 @@ Initial position in the room is lost between restarts of SteamVR. Position in th
 
 <u>**Workaround**</u>
 
-Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_. Now perform the Room Setup procedure.
+Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_ (this part is critical, as it forces the driver to acquire a valid room anchor). Now perform the [Room Setup](../wiki/Setting-up-tracking) procedure.
 
 <u>**Solution**</u>
 
@@ -148,7 +148,7 @@ The view in the headset is not level (parallel to the horizon), but instead tilt
 
 <u>**Solution**</u>
 
-This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the Room Setup. Make sure to look around the room for a minute or two before entering the Room Setup.
+This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the [Room Setup](../wiki/Setting-up-tracking). Make sure to look around the room for a minute or two before entering the Room Setup.
 
 # Controllers
 
