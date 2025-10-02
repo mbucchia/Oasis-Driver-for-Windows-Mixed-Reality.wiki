@@ -28,6 +28,16 @@ The unlock procedure completes on my system with an AMD GPU, however SteamVR fai
 
 Install [AMD Adrenalin 25.9.2](https://drivers.amd.com/drivers/amd-software-adrenalin-edition-25.9.2-win10-win11-sep-rdna.exe) and not other version. AMD versioning scheme is odd, and some drivers are numbered 25.10.x but do not have the correct fix for Oasis.
 
+## Incorrect Version of Windows
+
+<u>**Problem**</u>
+
+The unlock procedure completes on my system with an AMD GPU, however SteamVR fails to start.
+
+<u>**Solution**</u>
+
+The AMD driver will only enable support for Oasis on Windows 11 24H2 and above. This is because AMD does not want to break compatibility with the Mixed Reality Portal on older versions of Windows. You have no choice but to update to Windows 11 24H2 or above.
+
 ## Cannot use 60Hz mode
 
 <u>**Problem**</u>
