@@ -54,7 +54,7 @@ This workaround is effective for most users, but not all.
 
 <u>**Solution**</u>
 
-Under investigation. This issue is the result of some incorrect math (due to unknown/proprietary code in the original Windows Mixed Reality). The developer now has access to a loaner unit exhibiting this problem, and will attempt to understand its root cause.
+Under investigation. This issue is the result of some incorrect math (due to unknown/proprietary code in the original Windows Mixed Reality). The developer now has access to a loaner unit exhibiting this problem and will attempt to understand its root cause.
 
 ## Visual artifacts/blocks [_HP Reverb G2 only_]
 
@@ -86,13 +86,13 @@ If the setting is not accessible from _SteamVR Settings_, try manually unsetting
 
 <u>**Solution**</u>
 
-None. The developer cannot reproduce the issue, but hopes to be able to dedicate some time to troubleshoot it in the future.
+None. The developer cannot reproduce the issue but hopes to be able to dedicate some time to troubleshoot it in the future.
 
 ## Tearing at the middle/bottom of the screen
 
 <u>**Problem**</u>
 
-There is a visible tear of the screen, where one part of the screen seems to "lag" behind.
+There is a visible tear of the screen, where one part of the screen seems to "lag" behind. It is unclear if this issue is unit specific (your headset) or machine specific (GPU, driver, etc...).
 
 <u>**Workaround**</u>
 
@@ -100,9 +100,19 @@ Switch the refresh rate to 60Hz.
 
 <u>**Solution**</u>
 
-None. The developer cannot reproduce the issue, but hopes to be able to dedicate some time to troubleshoot it in the future.
+None. The developer cannot reproduce the issue but hopes to be able to dedicate some time to troubleshoot it in the future.
 
 ## Hybrid GPU / Laptops
+
+<u>**Problem**</u>
+
+The unlock procedure fails to find the HDMI/DisplayPort output for the headset, and SteamVR cannot start and open the display output.
+
+<u>**Solution**</u>
+
+Ensure that the "high performance" graphics adapter is enabled. You may also try adding the following applications to the list of applications that prefer use of the high performance graphics adapter: `Steam\steamapps\common\Oasis Driver for Windows Mixed Reality\unlock\unlock_wmr.exe`, `steam\steamapps\common\SteamVR\bin\win64\vrserver.exe`, `steam\steamapps\common\SteamVR\bin\win64\vrcompositor.exe` and `steam\steamapps\common\SteamVR\bin\win64\vrstartup.exe`.
+
+Unfortunately, not all topologies of hybrid GPUs are supported by SteamVR native drivers, hence it is possible that this issue is unavoidable on certain laptops.
 
 # Headset tracking
 
@@ -110,13 +120,25 @@ None. The developer cannot reproduce the issue, but hopes to be able to dedicate
 
 <u>**Problem**</u>
 
+The view in the headset is too high or too low, not matching my actual height.
+
 <u>**Solution**</u>
+
+Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_. Now perform the Room Setup procedure. When asked to calibrate height, lay the headset flat on the floor, enter 0cm/0in height, and press _Calibrate_.
 
 ## Headset is occasionally "teleported"
 
 <u>**Problem**</u>
 
+Initial position in the room is lost between restarts of SteamVR. Position in the room "jumps" around when looking in certain directions.
+
+<u>**Workaround**</u>
+
+Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_. Now perform the Room Setup procedure.
+
 <u>**Solution**</u>
+
+Under investigation. This issue is caused by the lack of redundancy when tracking "room anchors". The developer wishes to implement a network of redundant anchors to reduce the frequency of this issue.
 
 ## Headset view is tilted sideways
 
