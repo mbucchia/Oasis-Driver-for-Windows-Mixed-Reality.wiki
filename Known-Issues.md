@@ -1,8 +1,40 @@
-# Recurring crash and Environment Data
+# Stability / Crashes
+
+## Recurring crash at start-up
+
+**Problem**
 
 If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds! This issue may also happen if some corruption happens during the initial set-up process.
 
+**Workaround**
+
 This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete a folder manually, then re-running the Room Setup.
+
+**Solution**
+
+No long-term solution planned. Detecting the corruption does not seem possible, and preemptively deleting the environment data is detrimental to quality of tracking.
+
+# AMD GPUs
+
+## Incorrect Driver
+
+**Problem**
+
+The unlock procedure completes on my system with an AMD GPU, however SteamVR fails to start.
+
+**Solution**
+
+Install [AMD Adrenalin 25.9.2](https://drivers.amd.com/drivers/amd-software-adrenalin-edition-25.9.2-win10-win11-sep-rdna.exe) and not other version. AMD versioning scheme is odd, and some drivers are numbered 25.10.x but do not have the correct fix for Oasis.
+
+## Cannot use 60 Hz mode
+
+**Problem**
+
+Cannot select 60Hz mode in the SteamVR Settings, only 90Hz mode is available.
+
+**Solution**
+
+None. This issue has been reported to AMD.
 
 # Unlock procedure is stuck
 
