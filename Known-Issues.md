@@ -4,7 +4,9 @@
 
 **Problem**
 
-If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This may lead Oasis to crash repeatedly after a few seconds! This issue may also happen if some corruption happens during the initial set-up process.
+SteamVR starts up and is usable for a few seconds, including display in the headset and tracking, but consistently crashes.
+
+If your machine was upgraded from a version of Windows with the Mixed Reality Portal, there is a high chance that some stale data is present or corrupted. This issue may also happen if some corruption happens during the initial set-up process.
 
 **Workaround**
 
@@ -12,7 +14,7 @@ This can be solved by [clearing the environment data](../wiki/Troubleshooting-Gu
 
 **Solution**
 
-No long-term solution planned. Detecting the corruption does not seem possible, and preemptively deleting the environment data is detrimental to quality of tracking.
+No further work planned. Detecting the corruption does not seem possible and preemptively deleting the environment data is detrimental to quality of tracking.
 
 # AMD GPUs
 
@@ -30,37 +32,73 @@ Install [AMD Adrenalin 25.9.2](https://drivers.amd.com/drivers/amd-software-adre
 
 **Problem**
 
-Cannot select 60Hz mode in the SteamVR Settings, only 90Hz mode is available.
+Cannot select 60Hz mode in the _SteamVR Settings_, only 90Hz mode is available.
 
 **Solution**
 
-None. This issue has been reported to AMD.
+None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
 
 # Image distortion
 
-## Cross-eye feeling, eye relief issue
+## Cross-eye feeling, double vision, poor eye relief issue
 
 **Problem**
 
-The distortion does not appear correct, causing a convergence issue for the user (and some discomfort).
+On a minority number of units, due to specific factory calibrations, the stereoscopic distortion does not appear correct, causing a convergence issue for the user (and some discomfort). In layman's terms, the 3D image doesn't look right.
 
 **Workaround**
 
-Use the SteamVR Settings -> Windows Mixed Reality -> Distortion Correction Right (Preferred) slider and slowly adjust the value until the issue disappears.
+Use the _SteamVR Settings_ -> _Windows Mixed Reality_ -> _Distortion Correction Right (Preferred)_ slider and slowly adjust the value until the issue disappears.
 
 This workaround is effective for most users, but not all.
 
 **Solution**
 
-The cause of the incorrect distortion calculation is being investigated.
+Under investigation. This issue is the result of some incorrect math (due to unknown/proprietary code in the original Windows Mixed Reality). The developer now has access to a loaner unit exhibiting this problem, and will attempt to understand its root cause.
 
 ## Visual artifacts/blocks [_HP Reverb G2 only_]
+
+**Problem**
+
+On a minority number of units, due to specific factory calibrations, lines or triangles are visible in the middle of the display or near the edges of the display.
+
+**Workaround**
+
+This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> _Use Hidden Area Mesh_ -> _Off_.
+
+**Solution**
+
+Under investigation. This issue is the result of the advanced distortion profile used on Reverb G2, where the distortion function does not diverge to infinity, but rather behave randomly outside of the distortion area. Such function is incompatible with the distortion model used by SteamVR. A workaround is already in place in the driver, reducing the likelihood of this issue, but not eliminating it.
 
 # Video
 
 ## Starting SteamVR in 60Hz mode causes a crash
 
+**Problem**
+
+StreamVR crashes at startup or fails to initialize the display when 60Hz mode is selected.
+
+**Workaround**
+
+Switch the refresh rate to 90Hz for SteamVR to start, then the refresh rate can be changed (without a restart) to 60Hz.
+
+**Solution**
+
+None. The developer cannot reproduce the issue, but hopes to be able to dedicate some time to troubleshoot it in the future.
+
 ## Tearing at the middle/bottom of the screen
+
+**Problem**
+
+There is a visible tear of the screen, where one part of the screen seems to "lag" behind.
+
+**Workaround**
+
+Switch the refresh rate to 60Hz.
+
+**Solution**
+
+None. The developer cannot reproduce the issue, but hopes to be able to dedicate some time to troubleshoot it in the future.
 
 ## Hybrid GPU / Laptops
 
@@ -97,12 +135,6 @@ There is no solution at this time.
 The unlock procedure hangs forever after the message "Display EDID" or by repeating "Device does not need manual activation of the display". This issue has two main causes:
 - Bad connection (sometimes USB, but mostly HDMI/DP) to the headset. Please try different USB port and display ports. Try removing hubs or adapters.
 - Hybrid GPU (laptop). Make sure to change your laptop settings to use the "high performance" GPU for Oasis.
-
-# Lines or triangle visible in the middle of the display
-
-This affects only some HP Reverb G2 units. The factory calibrations trigger a bug that causes visible artifact on the screen. This issue can be worked around by toggling SteamVR Settings -> Windows Mixed Reality -> Use Hidden Area Mesh -> Off. You will need to toggle "Show advanced settings" in SteamVR in order to see this option.
-
-  <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/9c9c2771-c65d-4503-8ab5-9223da493bbb" />
 
 # Passthrough camera orientation is incorrect
 
