@@ -22,6 +22,8 @@ Do not leave negative reviews because you are unable to meet the minimum require
 
 No.
 
+A few hours investigating Proton showed that it lack of several chunks of USB support to make this happen.
+
 ### <u>Which headset can I use?</u>
 
 It works with any Windows Mixed Reality headset, which are [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).
