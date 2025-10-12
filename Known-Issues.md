@@ -236,6 +236,16 @@ You can use the Trigger to "grab" and scroll left and right.
 
 None planned. This issue already existed in the original Windows Mixed Reality for SteamVR driver.
 
+## Battery level is not scaled properly
+
+<u>**Problem**</u>
+
+Brand new battery show around 70% instead of 100%.
+
+<u>**Solution**</u>
+
+None. This issue is being investigated.
+
 # Passthrough
 
 ## Camera orientation is incorrect [_HP Reverb G2 v2 only_]
