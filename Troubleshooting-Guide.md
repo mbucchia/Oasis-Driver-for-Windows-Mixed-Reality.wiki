@@ -5,20 +5,29 @@
 Making sure your configuration is supported:
 
 - **My headset is a Windows Mixed Reality headset [listed here](https://learn.microsoft.com/en-us/windows/mixed-reality/enthusiast-guide/before-you-buy-faqs#technical-specifications).** Oasis does not work on non-WMR headsets.
+
 - **My computer is equipped with an Nvidia or AMD graphics card.** Oasis does not support Intel graphic cards.</u>
-  - As of writing (9/27), [HP Reverb G1 is not supported on AMD](https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki/Frequently-Asked-Questions#does-it-work-with-amd-graphics-cards).
+
 - **My computer runs the latest Windows 11.** Developer does not provide support for non-current versions of Windows.
+
 - **My Graphics Card driver is up-to-date.** Developer does not provide support for older drivers.
+
 - **The "Oasis Driver for Windows Mixed Reality" application in Steam is up-to-date.** Developer does not provide support for older versions of the application.
+
 - **SteamVR is up-to-date.** If running the SteamVR Beta, please opt-out of the Beta and try with the stable version.
+
 - **My headset's USB is connected through USB 3.0.** If you don't use USB 3.0 your controllers will not be tracking!
+
 - **Take a look at the [[Known Issues]].** Some issues are already documented and being worked on. Please use patience.
 
 Quick steps that resolve 99% of the issues:
 
 - **I have restarted the computer**. This solves the majority of problems.
+
 - **I have (re)run the [[Procedure to unlock headset and controllers for Oasis]]**. Always try re-running the unlock procedure in case of issues.
+
 - **I have (re)done [[Pairing Motion Controllers]].**
+
 - **I have done Clearing Environment Data in the [[Settings]] and re-done [[Setting up tracking]].**
 
 # Take a look at the [Steam forum](https://steamcommunity.com/app/3824490/discussions/0/)
@@ -26,6 +35,10 @@ Quick steps that resolve 99% of the issues:
 The [Steam discussions forum](https://steamcommunity.com/app/3824490/discussions/0/) should be filled with other users sharing their experience, and sometimes provide effective solutions to common issues.
 
 # Check your cabling
+
+This seems to be the largest cause for issues.
+
+If the headset isn't detected, shows a black screen, does not see the motion controllers, try shuffling around your cables.
 
 **9 issue out of 10 is resolved by fixing a connection issue (eg: try a different USB).**
 
@@ -55,6 +68,12 @@ Find the folder named `WindowsHolographicDevices` and delete it.
 ![image](https://github.com/user-attachments/assets/8b3e8eee-e8a1-4228-b6d7-9797cd5dc910)
 
 You may now start SteamVR and perform the "Clear Environment Data" steps above once again. At this point now, all the previous data should really be gone.
+
+# Revert All Settings in your GPU driver (eg: Nvidia Control Panel)
+
+None of these settings are useful for VR and they almost always make things worse.
+
+![image](https://github.com/user-attachments/assets/6e7485fc-9b37-4354-bc5c-b25b0adb4212)
 
 # Making sure SteamVR is set as OpenXR runtime
 
