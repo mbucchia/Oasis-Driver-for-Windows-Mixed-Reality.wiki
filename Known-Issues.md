@@ -106,8 +106,8 @@ There is a visible tear of the screen, where one part of the screen seems to "la
 
 <u>**Workaround**</u>
 
-- Some users claim that reverting to NVidia driver 536.67 resolved this issue.
-- Switch the refresh rate to 60Hz in _SteamVR Settings_ -> _General_.
+- Reverting to NVidia driver 546.65 resolves this issue.
+- Alternatively, switch the refresh rate to 60Hz in _SteamVR Settings_ -> _General_.
 
 <u>**Solution**</u>
 
