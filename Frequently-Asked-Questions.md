@@ -139,6 +139,10 @@ This tool was needed for certain applications, such as BeamNG.Drive, with the or
 
 No.
 
+### <u>Can I make donations to support the developer?</u>
+
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
+
 ### <u>Tell me more about "Oasis"</u>
 
 Oasis was the internal codename for Windows Mixed Reality within the Microsoft team.
