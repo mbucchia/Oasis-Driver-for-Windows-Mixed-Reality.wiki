@@ -18,6 +18,10 @@ If you are here, then you are most likely looking for one of the following thing
   - Most issues are user errors or misconfigurations and not actual bugs. Use the resources above to resolve these issues.
   - Really, please, do not waste my time by skipping the documentation and [[Troubleshooting Guide]]. The answer you are looking for is likely already there.
 
+# Donations
+
+Donations are welcome and totally optional. You may use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
+
 # Quickstart
 
 ## Prerequisites
