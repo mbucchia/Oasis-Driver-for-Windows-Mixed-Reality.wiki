@@ -20,7 +20,7 @@ If you are here, then you are most likely looking for one of the following thing
 
 # Donations
 
-Donations are welcome and totally optional. You may use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
 
 # Quickstart
 
