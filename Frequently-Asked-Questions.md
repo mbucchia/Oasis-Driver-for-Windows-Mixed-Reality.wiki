@@ -36,7 +36,7 @@ Yes.
 
 Yes, but with some limitations.
 
-Starting AMD Adrenalin 25.9.2 and when using exclusively Windows 11 24H2 & up, Oasis can be used with AMD GPUs.
+With AMD Adrenalin 25.9.2 or 25.11.1 or newer, and when using exclusively Windows 11 24H2 & up, Oasis can be used with AMD GPUs.
 
 - Some headsets do not work because of an [issue inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F). It's not possible to predict which headsets have issues.
 - 60Hz mode is not available because the AMD driver does not advertise it.
