@@ -171,7 +171,7 @@ The quality of the tracking of the motion controllers is poor and/or the control
 
 <u>**Workaround**</u>
 
-Ensure optimal Bluetooth quality. Use an antenna when possible. Connect your USB Bluetooth receive to a USB 2.0 port away from a USB 3.0 port. Use a higher quality/brand Bluetooth receiver.
+Ensure optimal Bluetooth quality. Use an antenna when possible. Connect your USB Bluetooth receiver to a USB 2.0 port away from any USB 3.0 port that is being used (with a USB 3.0 device actively connected). Use a higher quality/brand Bluetooth receiver.
 
 <u>**Solution**</u>
 
