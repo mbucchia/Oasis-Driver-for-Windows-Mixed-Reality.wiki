@@ -36,7 +36,7 @@ You **don't need** to uninstall the above in order to use Oasis. You will need t
 
 The combination of GPU/drivers/Windows version can be a bit complex, below is a table to help understand what is supported.
 
-- **Always use the latest stable driver for your GPU.** For example, Oasis only works with AMD Adrenalin 25.9.2. Note that AMD Adrenalin RC driver 25.10 do not work.
+- **Always use the latest stable driver for your GPU.** For example, Oasis only works with AMD Adrenalin 25.9.2 or 25.11.1 or newer. Note that AMD Adrenalin RC driver 25.10 does not work.
 
 | | Windows 10 | Windows 11<br>(23H2 & below) | Windows 11<br>(24H2 & above) | Notes |
 | ---: | :-: | :-: | :-: | --- |
