@@ -26,7 +26,7 @@ The unlock procedure completes on my system with an AMD GPU, however SteamVR fai
 
 <u>**Solution**</u>
 
-Install [AMD Adrenalin 25.9.2](https://drivers.amd.com/drivers/amd-software-adrenalin-edition-25.9.2-win10-win11-sep-rdna.exe) and no other version. AMD versioning scheme is odd, and some drivers are numbered 25.10.x but do not have the correct fix for Oasis.
+Install AMD Adrenalin 25.9.2 or 25.11.1 or newer. AMD versioning scheme is odd, and some drivers are numbered 25.10.x but do not have the correct fix for Oasis.
 
 ## Incorrect Version of Windows
 
