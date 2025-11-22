@@ -58,4 +58,4 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
-    The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` folder as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
+    The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` and `%LocalAppData%\WindowsHolographicDevices` folders as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
