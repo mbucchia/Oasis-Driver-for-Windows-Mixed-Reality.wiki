@@ -10,7 +10,7 @@ If your machine was upgraded from a version of Windows with the Mixed Reality Po
 
 <u>**Workaround**</u>
 
-This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete the `WindowsHolographicDevices` folder manually, then re-run the [Room Setup](../wiki/Setting-up-tracking).
+This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data), in particular solution 2 where you delete the `WindowsHolographicDevices` folders manually, then re-run the [Room Setup](../wiki/Setting-up-tracking).
 
 <u>**Solution**</u>
 
@@ -177,26 +177,6 @@ Ensure optimal Bluetooth quality. Use an antenna when possible. Connect your USB
 
 Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. However, the developer plan to implement support for it, which greatly improves the tracking quality on these headsets.
 
-## Controller is paired in Windows but not detected by SteamVR
-
-<u>**Problem**</u>
-
-Most often, this issue is caused by poor Bluetooth. In some cases, it may be caused by a bad motion controllers cache.
-
-Make sure you have re-run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis), as it fixes the most common issues.
-
-<u>**Workaround**</u>
-
-Exit SteamVR.
-
-Open the folder in File Explorer: `%LocalAppData%\Microsoft\Windows\MotionController`. There should be two folders: `Calibration` and `FirmwareVersion`.
-
-Delete `Calibration`.
-
-<u>**Solution**</u>
-
-Under investigation. Will likely add the workaround above to the unlock procedure automatically.
-
 ## Controller is detected by SteamVR, buttons work, but not tracking
 
 <u>**Problem**</u>
@@ -222,30 +202,6 @@ Try using community bindings through the _SteamVR Settings_ -> _Controllers_ con
 <u>**Solution**</u>
 
 Under investigation. Some games (like Resonite) could receive better compatibility if Oasis "looked" more like the previous Windows Mixed Reality for SteamVR driver.
-
-## Navigation in the dashboard doesn't use the joystick left/right
-
-<u>**Problem**</u>
-
-This affects only HP Reverb G2 Motion Controllers (the ones with the ABXY buttons). In the dashboard, the joystick cannot be used to scroll left and right.
-
-<u>**Workaround**</u>
-
-You can use the Trigger to "grab" and scroll left and right.
-
-<u>**Solution**</u>
-
-None planned. This issue already existed in the original Windows Mixed Reality for SteamVR driver.
-
-## Battery level is not scaled properly
-
-<u>**Problem**</u>
-
-Brand new battery show around 70% instead of 100%.
-
-<u>**Solution**</u>
-
-None. This issue is being investigated.
 
 # Passthrough
 
