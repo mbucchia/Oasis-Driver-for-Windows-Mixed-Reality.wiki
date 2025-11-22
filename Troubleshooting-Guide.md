@@ -61,7 +61,7 @@ When first moving from the Mixed Reality Portal to Oasis Driver for Windows Mixe
 
 If that still doesn't solve the issue, you may have to manually delete some files.
 
-Make sure SteamVR is shut down.
+Make sure SteamVR is shut down and follow **all 3 steps below**.
 
 **Step 1**
 
@@ -73,13 +73,15 @@ Find the folder named `WindowsHolographicDevices` and delete it.
 
 ![image](https://github.com/user-attachments/assets/8b3e8eee-e8a1-4228-b6d7-9797cd5dc910)
 
-** Step 2**
+**Step 2**
 
 Open a File Explorer window, then type `%LocalAppData%` in the navigation bar. This folder is also named `C:\Users\<your user name>\AppData\Local`.
 
 Find the folder named `WindowsHolographicDevices` and delete it.
 
 ![image](https://github.com/user-attachments/assets/ce841c26-55d8-4b3c-822a-4e1058632c85)
+
+**Step 3**
 
 You may now start SteamVR and perform the "Clear Environment Data" steps above once again. At this point now, all the previous data should really be gone.
 
