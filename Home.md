@@ -46,7 +46,7 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 ## Installation procedure
 
-1) If you are running Windows 11 23H2, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis.
+1) **If you are running Windows 11 23H2**, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis. **If you are running 24H2 or newer, do not disable anything.**
 
 2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
