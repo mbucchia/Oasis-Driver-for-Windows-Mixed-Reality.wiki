@@ -213,7 +213,7 @@ The passthrough cameras are incorrectly being displayed side-ways (rotated by 90
 
 <u>**Workaround**</u>
 
-Please use _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Rotate Passthrough Cameras (HP Reverb G2 v2)_](wiki/Settings#rotate-passthrough-cameras-hp-reverb-g2-v2) to correct the issue.
+Please use _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Rotate Passthrough Cameras (HP Reverb G2 v2)_](../wiki/Settings#rotate-passthrough-cameras-hp-reverb-g2-v2) to correct the issue.
 
 <u>**Solution**</u>
 
