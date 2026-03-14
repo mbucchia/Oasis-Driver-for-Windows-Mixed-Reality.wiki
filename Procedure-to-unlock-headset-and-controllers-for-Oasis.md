@@ -20,10 +20,12 @@ This procedure is necessary in order to make your headset and motion controllers
 4) When prompted, disconnect the headset from the USB port, and reconnect it. You do not need to disconnect the HDMI/DisplayPort cable. Press OK to proceed further.
   ![image](https://github.com/user-attachments/assets/03e411cc-c097-460c-a2d9-ee85e0e74583)
 
-5) If/when prompted, turn off your controllers, and turn them back on. Press OK to proceed further.
+5) If your headset supports built-in Bluetooth (HP Reverb, HP Reverb G2 and Samsung Odyssey+), you may be prompted to attempt [[Pairing Motion Controllers]].
+
+6) If/when prompted, turn off your controllers, and turn them back on. Press OK to proceed further.
   ![image](https://github.com/user-attachments/assets/31fd1c56-a8ec-43f4-b709-7d25060eac9d)
 
-6) You are done!
+7) You are done!
   ![image](https://github.com/user-attachments/assets/c3e79156-1d7b-411f-8652-3fdd3957a699)
 
 # Unexpected error while opening MR USB device: 6
