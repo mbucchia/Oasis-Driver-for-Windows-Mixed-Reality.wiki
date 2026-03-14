@@ -171,11 +171,7 @@ The quality of the tracking of the motion controllers is poor and/or the control
 
 <u>**Workaround**</u>
 
-Ensure optimal Bluetooth quality. Use an antenna when possible. Connect your USB Bluetooth receiver to a USB 2.0 port away from any USB 3.0 port that is being used (with a USB 3.0 device actively connected). Use a higher quality/brand Bluetooth receiver.
-
-<u>**Solution**</u>
-
-Oasis does not support the built-in Bluetooth interface that was included with the Samsung Odyssey+, HP Reverb G1 and G2. However, the developer plan to implement support for it, which greatly improves the tracking quality on these headsets.
+Ensure optimal Bluetooth quality. Use built-in Bluetooth on HP Reverb, HP Reverb G2 and Samsung Odyssey+. Use an antenna when possible. Connect your USB Bluetooth receiver to a USB 2.0 port away from any USB 3.0 port that is being used (with a USB 3.0 device actively connected). Use a higher quality/brand Bluetooth receiver.
 
 ## Controller is detected by SteamVR, buttons work, but not tracking
 
