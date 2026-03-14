@@ -9,7 +9,7 @@ You can choose to use the built-in Bluetooth receiver in the headset, which is r
 > [!WARNING]
 > Support for the built-in Bluetooth receiver is currently only available in the Preview branch of Oasis.
 
-1. To begin the pairing process, start the [[Procedure to unlock headset and controllers for Oasis]].**
+1. To begin the pairing process, start the [[Procedure to unlock headset and controllers for Oasis]].
 
 2. Once the phase to unlock the headset is complete, you will be prompted about pairing controllers, starting with the reft side controller. Click "Yes" to continue. If your left side controller is already paired, you may press "No" to skip pairing: your existing pairing will not be discarded!
 
