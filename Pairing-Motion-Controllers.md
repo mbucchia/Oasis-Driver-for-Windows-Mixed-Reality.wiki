@@ -17,7 +17,7 @@ You can choose to use the built-in Bluetooth receiver in the headset, which is r
 
 3. Power on your motion controller by holding the Windows button on the controller until the controller lights up.
 
-4. Open the battery compartment on the motion controller and use the small button to make the device discoverable. Press "OK" on the prompt to continue.
+4. Open the battery compartment on the motion controller and hold the small button until the lights begin to slowly pulse to make the device discoverable. Press "OK" on the prompt to continue.
 
    ![image](https://github.com/user-attachments/assets/8cf08818-13e8-429c-88c9-bb9504adc4e3)
 
@@ -39,7 +39,7 @@ You can choose to use the built-in Bluetooth receiver in the headset, which is r
 
 2. Power on your motion controller by holding the Windows button on the controller until the controller lights up.
 
-2. Open the battery compartment on the motion controller and use the small button to make the device discoverable and complete pairing.
+2. Open the battery compartment on the motion controller and hold the small button until the lights begin to slowly pulse to make the device discoverable and complete pairing.
 
    ![image](https://github.com/user-attachments/assets/921be170-d963-4606-8fe0-c3d5c43e0d47)
 
