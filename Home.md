@@ -2,6 +2,10 @@
 
 # Hello and Welcome to the Oasis Driver for Windows Mixed Reality documentation.
 
+Oasis is a Windows 11 driver for SteamVR for VR headsets of the Windows Mixed Reality family, such as the HP Reverb, Samsung Odyssey, Lenovo Explorer, or Dell Visor. This driver does not require the Mixed Reality Portal application and is therefore compatible with the latest versions of Windows 11 (24H2 and future).
+
+The driver offers full headset and motion controller tracking as well as a native SteamVR rendering pipeline. It can run OpenVR and OpenXR applications through SteamVR.
+
 **----> [OFFICIAL STEAM STORE PAGE](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) <----**
 
 **----> [OFFICIAL DISCUSSIONS FORUM](https://steamcommunity.com/app/3824490/discussions/0/) <----**
