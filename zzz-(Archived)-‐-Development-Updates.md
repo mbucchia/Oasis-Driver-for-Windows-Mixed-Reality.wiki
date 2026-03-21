@@ -1,3 +1,10 @@
+# (Latest)
+
+Lots of old information online - so let's add some more details in case you end up on this (outdated) page:
+
+- Built-in Bluetooth is now supported on HP Reverb, HP Reverb G2 and Samsung Odyssey+
+- AMD GPUs are now supported on Windows 11
+
 # August 19th, 2025 - Progress update
 
 ## Confirmed launch date
