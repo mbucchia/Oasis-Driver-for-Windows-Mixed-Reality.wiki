@@ -6,9 +6,6 @@ You may use any brand/generation of Windows Mixed Reality controller with any he
 
 You can choose to use the built-in Bluetooth receiver in the headset, which is recommended for better performance. However, you may also follow the procedure for [Other headsets](#other-headsets) if you prefer to use a motherboard or add-on Bluetooth receiver.
 
-> [!WARNING]
-> Support for the built-in Bluetooth receiver is currently only available in the Preview branch of Oasis.
-
 1. To begin the pairing process, start the [[Procedure to unlock headset and controllers for Oasis]].
 
 2. Once the phase to unlock the headset is complete, you will be prompted about pairing controllers, starting with the reft side controller. Click "Yes" to continue. If your left side controller is already paired, you may press "No" to skip pairing: your existing pairing will not be discarded!
