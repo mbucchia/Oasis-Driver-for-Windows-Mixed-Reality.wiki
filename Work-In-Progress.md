@@ -1,6 +1,6 @@
 In addition to fixing the [[Known Issues]], the following ideas and features are under consideration:
 
-- Implement "Room View" passthrough, like available on Valve Index or HTC Vive headsets [CURRENTLY IN PRIVATE BETA].
+- Implement "Room View" passthrough, like available on Valve Index or HTC Vive headsets [CURRENTLY IN PREVIEW].
 
 - Allow to customize vertical FOV tangents individually, a feature often requested by simmers.
 
