@@ -33,6 +33,7 @@ Some AMD drivers don't work. Try one of the verified drivers:
 | 25.9.2 | ✅ |
 | 25.10.x | ❌ |
 | 25.11.1 | ✅ |
+| 25.12.1 | ✅ |
 | 26.1.1 | ✅ |
 | 26.2.1 | ✅ |
 | 26.2.2 | ✅ |
