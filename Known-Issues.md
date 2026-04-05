@@ -60,7 +60,7 @@ None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
 
 # Image distortion
 
-## Cross-eye feeling, double vision, poor eye relief issue
+## Cross-eye feeling, double vision, poor eye relief issue [FIX IN PREVIEW BRANCH]
 
 <u>**Problem**</u>
 
@@ -76,7 +76,7 @@ This workaround is effective for most users, but not all.
 
 Under investigation. This issue is the result of some incorrect math (due to unknown/proprietary code in the original Windows Mixed Reality). The developer now has access to a loaner unit exhibiting this problem and will attempt to understand its root cause.
 
-## Visual artifacts/blocks [_HP Reverb G2 only_]
+## Visual artifacts/blocks [_HP Reverb G2 only_] [FIX IN PREVIEW BRANCH]
 
 <u>**Problem**</u>
 
@@ -211,7 +211,7 @@ Under investigation. Some games (like Resonite) could receive better compatibili
 
 # Passthrough
 
-## Camera orientation is incorrect [_HP Reverb G2 v2 only_]
+## Camera orientation is incorrect [_HP Reverb G2 v2 only_] [FIX IN PREVIEW BRANCH]
 
 <u>**Problem**</u>
 
