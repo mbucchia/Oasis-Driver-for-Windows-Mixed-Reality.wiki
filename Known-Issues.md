@@ -22,11 +22,21 @@ No further work planned. Detecting the corruption does not seem possible and pre
 
 <u>**Problem**</u>
 
-The unlock procedure completes on my system with an AMD GPU, however SteamVR fails to start.
+The unlock procedure completes on my system with an AMD GPU, however SteamVR fails to start or displays a pink screen.
 
 <u>**Solution**</u>
 
-Install AMD Adrenalin 25.9.2 or 25.11.1 or newer. AMD versioning scheme is odd, and some drivers are numbered 25.10.x but do not have the correct fix for Oasis.
+Some AMD drivers don't work. Try one of the verified drivers:
+
+| Version | Works |
+| --- | --- |
+| 25.9.2 | ✅ |
+| 25.10.x | ❌ |
+| 25.11.1 | ✅ |
+| 26.1.1 | ✅ |
+| 26.2.1 | ✅ |
+| 26.2.2 | ✅ |
+| 26.3.1 | ❌ |
 
 ## Incorrect Version of Windows
 
