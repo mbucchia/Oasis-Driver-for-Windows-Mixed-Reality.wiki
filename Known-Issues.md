@@ -18,6 +18,10 @@ No further work planned. Detecting the corruption does not seem possible and pre
 
 # AMD GPUs
 
+## GPU is too old
+
+**AMD only updated their RDNA driver to work with Oasis. This is the driver for RX5000, RX6000, RX7000 and RX9000 series. Older cards (such as 500 series) cannot work with Oasis due to the limitation of the AMD driver.
+
 ## Incorrect Driver
 
 <u>**Problem**</u>
