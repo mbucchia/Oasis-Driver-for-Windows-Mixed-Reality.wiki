@@ -43,7 +43,7 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 | | Windows 10 | Windows 11<br>(23H2 & below) | Windows 11<br>(24H2 & above) | Notes |
 | ---: | :-: | :-: | :-: | --- |
 | Nvidia GPU | ❌ | ✅ | ✅ | On Windows 10, Nvidia GPUs will often crash due to a WDDM issue |
-| AMD GPU | ❌ | ❌ | ✅ | -  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- 60Hz mode is not supported<br>- See [list of supported driver versions](../wiki/Known-Issues#incorrect-driver) |
+| AMD GPU | ❌ | ❌ | ✅ | - Requires RX5000 or higher<br>-  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- 60Hz mode is not supported<br>- See [list of supported driver versions](../wiki/Known-Issues#incorrect-driver) |
 | Intel GPU | ❌ | ❌ | ❌ | |
 
 ## Installation procedure
