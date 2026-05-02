@@ -52,7 +52,7 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
-3) Pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+3) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
 4) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
 
