@@ -16,6 +16,10 @@ This convenience option can be used to extend the duration before the controller
 
 This option can be used with games that do not support the Windows Mixed Reality motion controller buttons. It forces SteamVR to show your motion controllers as if they were Oculus Touch controllers (widely supported). On first generation Windows Mixed Reality controllers (with a trackpad), clicking on the left side of the trackpad simulates a press of the B/Y button, and clicking on the right side of the trackpad simulates a press of the A/X button. **This option requires restarting SteamVR.**
 
+## Use Windows button
+
+This option lets you pick how to bring the SteamVR Dashboard, either using the Windows key on the keyboard or the Windows button on the motion controllers.
+
 ## Using 1.2V Rechargeable Batteries
 
 This option lets the driver scale the state-of-charge of the motion controllers batteries when rechargeable 1.2V batteries are in use.
@@ -74,6 +78,10 @@ This option allows the user to specify an Inter-Pupil Distance manually in order
 
 This option can be used to alter the chromatic correction per channel, as described in [this tutorial](https://www.mtbs3d.com/articles/editorial/22920-guide-how-to-test-and-fix-chromatic-aberration-on-wmr-vr-headsets.html).
 
-## Distortion Correction Left
+## Force 3DoF Mode
 
-This option mirrors the "Distortion Correction Right (Preferred)" option. It is used for advanced control when attempting to correct cross-eye or eye height issues.
+This option disables positional tracking of the headset, and only uses rotational tracking. **This option disables the use of motion controllers.**
+
+## Room View ICD Adjustment
+
+This option allows to change the world scale for the passthrough cameras. **This option requires restarting SteamVR.**
