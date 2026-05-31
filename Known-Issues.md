@@ -67,23 +67,7 @@ None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
 
 # Image distortion
 
-## Cross-eye feeling, double vision, poor eye relief issue [FIX IN PREVIEW BRANCH]
-
-<u>**Problem**</u>
-
-On a minority number of units, due to specific factory calibrations, the stereoscopic distortion does not appear correct, causing a convergence issue for the user (and some discomfort). In layman's terms, the 3D image doesn't look right.
-
-<u>**Workaround**</u>
-
-Use the _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Distortion Correction Right (Preferred)_](../wiki/Settings#distortion-correction-right-preferred) slider and slowly adjust the value until the issue disappears.
-
-This workaround is effective for most users, but not all.
-
-<u>**Solution**</u>
-
-Under investigation. This issue is the result of some incorrect math (due to unknown/proprietary code in the original Windows Mixed Reality). The developer now has access to a loaner unit exhibiting this problem and will attempt to understand its root cause.
-
-## Visual artifacts/blocks [_HP Reverb G2 only_] [FIX IN PREVIEW BRANCH]
+## Visual artifacts/blocks [_HP Reverb G2 only_]
 
 <u>**Problem**</u>
 
@@ -215,22 +199,6 @@ Try using community bindings through the _SteamVR Settings_ -> _Controllers_ con
 <u>**Solution**</u>
 
 Under investigation. Some games (like Resonite) could receive better compatibility if Oasis "looked" more like the previous Windows Mixed Reality for SteamVR driver.
-
-# Passthrough
-
-## Camera orientation is incorrect [_HP Reverb G2 v2 only_] [FIX IN PREVIEW BRANCH]
-
-<u>**Problem**</u>
-
-The passthrough cameras are incorrectly being displayed side-ways (rotated by 90 degrees).
-
-<u>**Workaround**</u>
-
-Please use _SteamVR Settings_ -> _Windows Mixed Reality_ -> [_Rotate Passthrough Cameras (HP Reverb G2 v2)_](../wiki/Settings#rotate-passthrough-cameras-hp-reverb-g2-v2) to correct the issue.
-
-<u>**Solution**</u>
-
-None. When time allows, the developer hopes to auto-detect this condition and apply the rotation without the need to manually use the setting above.
 
 # Eye tracking
 
