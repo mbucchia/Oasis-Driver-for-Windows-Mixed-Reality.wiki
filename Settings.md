@@ -12,6 +12,18 @@ This option can be used to reset the spatial tracking data, similar to the optio
 
 This convenience option can be used to extend the duration before the controllers will shut themselves down after exiting SteamVR. The controllers will eventually turn off due to inactivity, even when this option is set to No.
 
+## Emulate Oculus Touch Controller
+
+This option can be used with games that do not support the Windows Mixed Reality motion controller buttons. It forces SteamVR to show your motion controllers as if they were Oculus Touch controllers (widely supported). On first generation Windows Mixed Reality controllers (with a trackpad), clicking on the left side of the trackpad simulates a press of the B/Y button, and clicking on the right side of the trackpad simulates a press of the A/X button. **This option requires restarting SteamVR.**
+
+## Using 1.2V Rechargeable Batteries
+
+This option lets the driver scale the state-of-charge of the motion controllers batteries when rechargeable 1.2V batteries are in use.
+
+## Vibration Strength
+
+This option lets the user attenuate the motion controller haptics (vibration) effects.
+
 ## Brightness
 
 This option allows overriding the brightness via software gamma correction.
@@ -20,31 +32,23 @@ This option allows overriding the brightness via software gamma correction.
 
 This option enables passing "user presence" to applications (whether the user is wearing the headset). Some applications may use the user presence to automatically pause the game or for certain gameplay elements. **This option requires restarting SteamVR.**
 
-## Rotate Passthrough Cameras (HP Reverb G2 v2)
+## Distortion Fix
 
-This option lets you correct the camera orientation when using SteamVR passthrough camera with an HP Reverb G2 v2. **This option requires restarting SteamVR.**
-
-## Distortion Correction Right (Preferred)
-
-This option allow the user to manually correct "cross-eye" distortion issue or incorrect "eye height" issue. Slowly adjust the value until your vision and comfort improve.
+This option allow the user to manually correct "cross-eye" distortion issue or incorrect "eye height" issue. Slowly adjust the value(s) until your vision and comfort improve. **Should be kept on Automatic if unsure.**
 
 ## Use Eye Tracking
 
 This option - **only useful with HP Reverb G2 Omnicept** - can be used to turn off eye tracking. This can be useful if experiencing crashes when eye tracking is available with your headset. **This option requires restarting SteamVR.**
+
+## Use App Transition Sound
+
+This option enables playing the original Mixed Reality Portal sound effect when starting a VR application.
 
 # Advanced Settings
 
 **These settings are for expert users. Do not modify them if unsure. Do not blindly follow online videos and tutorials.**
 
 To unlock the settings, you must toggle "Advanced Settings" to "Show" in the bottom left corner.
-
-## Emulate Oculus Touch Controller
-
-This option can be used with games that do not support the Windows Mixed Reality motion controller buttons. It forces SteamVR to show your motion controllers as if they were Oculus Touch controllers (widely supported). On first generation Windows Mixed Reality controllers (with a trackpad), clicking on the left side of the trackpad simulates a press of the B/Y button, and clicking on the right side of the trackpad simulates a press of the A/X button. **This option requires restarting SteamVR.**
-
-## Vibration Strength
-
-This option lets the user attenuate the motion controller haptics (vibration) effects.
 
 ## Color Correction Mode - Advanced
 
