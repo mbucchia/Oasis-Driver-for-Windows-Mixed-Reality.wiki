@@ -1,6 +1,3 @@
-> [!WARNING]
-> Support for Room View camera passthrough is currently only available in the Preview branch of Oasis.
-
 The black & white cameras on the front side of your headset may be used to see your surroundings. The corresponding settings can be found in the SteamVR Settings, under _Camera_.
 
 ![image](https://github.com/user-attachments/assets/1504aad7-e534-4146-b174-ae8fb32d87b2)
