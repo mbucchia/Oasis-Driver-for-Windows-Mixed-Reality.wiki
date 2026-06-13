@@ -75,7 +75,6 @@ No.
 
 - No cliffhouse. Instead, use SteamVR Home.
 - No Windows menu. Instead, use SteamVR dashboard.
-- No support for 32-bit OpenXR applications (uncommon). SteamVR does not support 32-bit OpenXR applications.
 
 ### <u>Can it run applications outside of Steam?</u>
 
