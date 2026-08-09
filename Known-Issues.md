@@ -46,6 +46,7 @@ Some AMD drivers don't work. Try one of the verified drivers:
 | 26.5.2 | ❌ |
 | 26.6.1 | ❌ |
 | 26.6.2 | ✅ |
+| 26.7.1 | ✅ |
 
 ## Incorrect Version of Windows
 
