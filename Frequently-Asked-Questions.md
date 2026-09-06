@@ -20,9 +20,9 @@ Do not leave negative reviews because you are unable to meet the minimum require
 
 ### <u>Does it work with Linux and derivatives?</u>
 
-No.
+Yes.
 
-A few hours investigating Proton showed that it lack of several chunks of USB support to make this happen.
+**Developer support is extremely limited** due to the large variations from one user to another. See [the instructions](https://store.steampowered.com/news/app/3824490/view/675130991105279383) for setting up Oasis on Linux.
 
 ### <u>Which headset can I use?</u>
 
