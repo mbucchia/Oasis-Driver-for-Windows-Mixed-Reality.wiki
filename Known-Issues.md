@@ -16,6 +16,32 @@ This can be solved by [clearing the environment data](../wiki/Troubleshooting-Gu
 
 No further work planned. Detecting the corruption does not seem possible and preemptively deleting the environment data is detrimental to quality of tracking.
 
+## [Linux] Does not load - fail with "Failed to start compositor: VRInitError_Compositor_CannotDRMLeaseDisplay"
+
+<u>**Workaround**</u>
+
+Switch to X11 seems to work reliably.
+
+<u>**Solution**</u>
+
+There appears to be versions of Mesa that are not compatible with how SteamVR interoperates with Wayland. Update your Mesa driver.
+
+Under investigation.
+
+## [Linux] Does not load - fail with "Failed to start compositor: VRInitError_Compositor_FailedToCreateMailbox"
+
+<u>**Problem**</u>
+
+On a minority number of units, due to specific factory calibrations, lines or triangles are visible in the middle of the display or near the edges of the display.
+
+<u>**Workaround**</u>
+
+This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> [_Use Hidden Area Mesh_](../wiki/Settings#use-hidden-area-mesh) -> _Off_.
+
+<u>**Solution**</u>
+
+Under investigation.
+
 # AMD GPUs
 
 ## GPU is too old
