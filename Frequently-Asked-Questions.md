@@ -22,7 +22,9 @@ Do not leave negative reviews because you are unable to meet the minimum require
 
 Yes.
 
-**Developer support is extremely limited** due to the large variations from one user to another. See [the instructions](https://store.steampowered.com/news/app/3824490/view/675130991105279383) for setting up Oasis on Linux.
+All credit goes to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) for developing the [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis.
+
+**Developer support is extremely limited** due to the large variations from one user to another. See [the instructions](https://store.steampowered.com/news/app/3824490/view/675130991105279383) for setting up Oasis on Linux. Join the [Linux VR Adventures](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fvronlinux.org%2Fdocs%2Fcommunity%2F) community for support.
 
 ### <u>Which headset can I use?</u>
 
