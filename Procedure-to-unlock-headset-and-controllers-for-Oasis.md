@@ -17,6 +17,8 @@ This procedure is necessary in order to make your headset and motion controllers
   ![image](https://github.com/user-attachments/assets/d9fb03f7-3865-440e-bac1-d323ddaae096)<br>
   **When prompted, accept for the program to make changes to your device.**
 
+   If the option to "Launch Unlock your headset & controllers for Oasis" is not presented to you, go to Properties of "Oasis Driver for Windows Mixed Reality" and under "General" change "Selected Launch Option" to "Ask when starting game".
+
 4) When prompted, disconnect the headset from the USB port, and reconnect it. You do not need to disconnect the HDMI/DisplayPort cable. Press OK to proceed further.
   ![image](https://github.com/user-attachments/assets/03e411cc-c097-460c-a2d9-ee85e0e74583)
 
