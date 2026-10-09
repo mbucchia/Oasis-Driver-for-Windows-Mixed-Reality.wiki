@@ -26,11 +26,9 @@ If you are here, then you are most likely looking for one of the following thing
 
 Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
 
-# Quickstart
+# Quickstart for Windows
 
 ## Prerequisites
-
-### Windows
 
 Before you get started, it is important to understand the following:
 - **Mixed Reality Portal** is not needed and will not do anything.
@@ -48,7 +46,27 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 | AMD GPU | ❌ | ❌ | ✅ | - Requires RX5000 or higher<br>-  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- 60Hz mode is not supported<br>- See [list of supported driver versions](../wiki/Known-Issues#incorrect-driver) |
 | Intel GPU | ❌ | ❌ | ❌ | |
 
-### Linux
+## Installation procedure
+
+1) **If you are running Windows 11 23H2**, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis. **If you are running 24H2 or newer, do not disable anything.**
+
+2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
+
+3) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+
+4) On **Windows**, run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+
+    The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. This means you missed step 1) above.
+
+4) On **Linux**, if your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+
+5) Run the [Room Setup](../wiki/Setting-up-tracking).
+
+    The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` and `%LocalAppData%\WindowsHolographicDevices` folders as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
+
+# Quickstart for Linux/SteamOS
+
+## Prerequisites
 
 There are a lot of variations on Linux, and I am not going to document them all. I have personally tested:
 
@@ -67,29 +85,7 @@ I was able to use Oasis on a Steam Machine, with the following caveats:
 - You must use Desktop mode
 - You must toggle **Developer Mode** and switch Desktop mode to X11 (_Steam Settings_ -> _Developer_ -> _Use Legacy X11 Desktop Mode_)
 
-You will need to install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
-
 ## Installation procedure
-
-### Windows
-
-1) **If you are running Windows 11 23H2**, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis. **If you are running 24H2 or newer, do not disable anything.**
-
-2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
-
-3) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
-
-4) On **Windows**, run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
-
-    The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. This means you missed step 1) above.
-
-4) On **Linux**, if your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
-
-5) Run the [Room Setup](../wiki/Setting-up-tracking).
-
-    The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` and `%LocalAppData%\WindowsHolographicDevices` folders as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
-
-### Linux/SteamOS
 
 1) **YOU DO NOT NEED TO INSTALL IGNITION SEPARATELY - OASIS COMES WITH IGNITION PACKAGED AND READY TO USE!**
 
