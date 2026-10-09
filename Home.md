@@ -2,7 +2,7 @@
 
 # Hello and Welcome to the Oasis Driver for Windows Mixed Reality documentation.
 
-Oasis is a Windows 11 driver for SteamVR for VR headsets of the Windows Mixed Reality family, such as the HP Reverb, Samsung Odyssey, Lenovo Explorer, or Dell Visor. This driver does not require the Mixed Reality Portal application and is therefore compatible with the latest versions of Windows 11 (24H2 and future).
+Oasis is a Windows 11 and Linux driver for SteamVR for VR headsets of the Windows Mixed Reality family, such as the HP Reverb, Samsung Odyssey, Lenovo Explorer, or Dell Visor. This driver does not require the Mixed Reality Portal application and is therefore compatible with the latest versions of Windows 11 (24H2 and future).
 
 The driver offers full headset and motion controller tracking as well as a native SteamVR rendering pipeline. It can run OpenVR and OpenXR applications through SteamVR.
 
@@ -30,6 +30,8 @@ Donations are welcome and totally optional. You may use [GitHub sponsorship](htt
 
 ## Prerequisites
 
+### Windows
+
 Before you get started, it is important to understand the following:
 - **Mixed Reality Portal** is not needed and will not do anything.
 - **Windows Mixed Reality for SteamVR** (Steam store) is not needed and will not do anything.
@@ -46,7 +48,11 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 | AMD GPU | ❌ | ❌ | ✅ | - Requires RX5000 or higher<br>-  Prior to Windows 11 24H2, the AMD driver blocks Oasis to allow Mixed Reality Portal<br>- 60Hz mode is not supported<br>- See [list of supported driver versions](../wiki/Known-Issues#incorrect-driver) |
 | Intel GPU | ❌ | ❌ | ❌ | |
 
+### Linux
+
 ## Installation procedure
+
+### Windows
 
 1) **If you are running Windows 11 23H2**, [disable the Mixed Reality device in Device Manager](../wiki/Using-with-older-versions-of-Windows) to avoid interference. You may re-enable it later if you choose to not use Oasis. **If you are running 24H2 or newer, do not disable anything.**
 
@@ -54,10 +60,22 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 3) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
-4) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+4) On **Windows**, run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
 
     The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. This means you missed step 1) above.
+
+4) On **Linux**, if your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
 5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
     The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` and `%LocalAppData%\WindowsHolographicDevices` folders as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
+
+### Linux
+
+1) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
+
+2) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers with your OS. If you don't have motion controllers, you can skip this step.
+
+3) If your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+
+4) Run the [Room Setup](../wiki/Setting-up-tracking).
