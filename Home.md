@@ -54,11 +54,9 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 3) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers using [Windows settings](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
-4) On **Windows**, run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
+4) Run the [unlock procedure](../wiki/Procedure-to-unlock-headset-and-controllers-for-Oasis).
 
     The most common issue you might encounter here is: "Unexpected error while opening MR USB device: 6". This means Mixed Reality Portal (on older Windows 11) is interfering. This means you missed step 1) above.
-
-4) On **Linux**, if your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
 5) Run the [Room Setup](../wiki/Setting-up-tracking).
 
@@ -97,6 +95,8 @@ I was able to use Oasis on a Steam Machine, with the following caveats:
 
 5) If your headset has a built-in Bluetooth receiver, run the pairing tool. In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch. Select "Launch to pair motion controllers on Samsung Odyssey+, HP Reverb and HP Reverb G2" and press Play. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
-   Note: On first run, a dialog "Wine Mono Install" will pop up, you may click Cancel to dismiss it.
+    If the option to "Launch to pair motion controllers on Samsung Odyssey+, HP Reverb and HP Reverb G2" is not presented to you, go to Properties of "Oasis Driver for Windows Mixed Reality" and under "General" change "Selected Launch Option" to "Ask when starting game".
+
+    Note: On first run, a dialog "Wine Mono Install" will pop up, you may click Cancel to dismiss it.
 
 6) Run the [Room Setup](../wiki/Setting-up-tracking).
