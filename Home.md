@@ -26,6 +26,8 @@ If you are here, then you are most likely looking for one of the following thing
 
 Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
 
+Linux support developed with [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition). Credits to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) and [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium), please seek their respective GitHub sponsors/Patreon to make a donation!
+
 # Quickstart for Windows
 
 ## Prerequisites
@@ -100,3 +102,7 @@ I was able to use Oasis on a Steam Machine, with the following caveats:
     Note: On first run, a dialog "Wine Mono Install" will pop up, you may click Cancel to dismiss it.
 
 6) Run the [Room Setup](../wiki/Setting-up-tracking).
+
+## Special Thanks
+
+Credit for Linux support goes to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) for developing the [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis!
