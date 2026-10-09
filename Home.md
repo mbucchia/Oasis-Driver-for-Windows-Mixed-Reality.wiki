@@ -24,9 +24,9 @@ If you are here, then you are most likely looking for one of the following thing
 
 # Donations
 
-Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
+**Oasis:** Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
 
-Linux support developed with [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition). Credits to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) and [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium), please seek their respective GitHub sponsors/Patreon to make a donation!
+**Linux support** developed with [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition). Credits to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) and [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium), please seek their respective GitHub sponsors/Patreon to make a donation!
 
 # Quickstart for Windows
 
