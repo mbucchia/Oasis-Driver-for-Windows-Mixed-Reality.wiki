@@ -50,6 +50,25 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
 ### Linux
 
+There are a lot of variations on Linux, and I am not going to document them all. I have personally tested:
+
+- Ubuntu 24.04 + X11 + AMD GPU + HP Reverb G2
+- Ubuntu 24.04 + X11 + Nvidia GPU + Samsung Odyssey+
+- SteamOS + X11 + Acer AH101 / Samsung Odyssey+
+
+I had no success with Wayland, but other users did. Common issues are outdated Mesa drivers.
+
+You will need to install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
+
+### SteamOS
+
+I was able to use Oasis on a Steam Machine, with the following caveats:
+
+- You must use Desktop mode
+- You must toggle **Developer Mode** and switch Desktop mode to X11 (_Steam Settings_ -> _Developer_ -> _Use Legacy X11 Desktop Mode_)
+
+You will need to install [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) from Steam if you don't already have it.
+
 ## Installation procedure
 
 ### Windows
@@ -70,12 +89,12 @@ The combination of GPU/drivers/Windows version can be a bit complex, below is a 
 
     The most common issue you might encounter above is a random crash(!) after a few seconds... This is a common issue after first setup. If you encounter this issue, please delete the `C:\ProgramData\WindowsHolographicDevices` and `%LocalAppData%\WindowsHolographicDevices` folders as explained [here](../wiki/Troubleshooting-Guide#clearing-environment-data).
 
-### Linux
+### Linux/SteamOS
 
 1) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
 2) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers with your OS. If you don't have motion controllers, you can skip this step.
 
-3) If your headset has a built-in Bluetooth receiver, run the [pairing tool](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+3) If your headset has a built-in Bluetooth receiver, run the pairing tool. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
 4) Run the [Room Setup](../wiki/Setting-up-tracking).
