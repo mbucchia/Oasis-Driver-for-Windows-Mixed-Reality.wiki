@@ -91,10 +91,16 @@ You will need to install [SteamVR](https://store.steampowered.com/app/250820/Ste
 
 ### Linux/SteamOS
 
-1) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
+1) **YOU DO NOT NEED TO INSTALL IGNITION SEPARATELY - OASIS COMES WITH IGNITION PACKAGED AND READY TO USE!**
 
-2) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers with your OS. If you don't have motion controllers, you can skip this step.
+2) Install [Oasis Driver for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/).
 
-3) If your headset has a built-in Bluetooth receiver, run the pairing tool. In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch. Select "Launch to pair motion controllers on Samsung Odyssey+, HP Reverb and HP Reverb G2" and press Play. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+3) Add the `70-wmr.rules` file found at the root of Oasis to your udev configuration (make sure to reload the udev rules and unplug/re-plug your headset after).
 
-4) Run the [Room Setup](../wiki/Setting-up-tracking).
+4) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers with your OS. If you don't have motion controllers, you can skip this step.
+
+5) If your headset has a built-in Bluetooth receiver, run the pairing tool. In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch. Select "Launch to pair motion controllers on Samsung Odyssey+, HP Reverb and HP Reverb G2" and press Play. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+
+   Note: On first run, a dialog "Wine Mono Install" will pop up, you may click Cancel to dismiss it.
+
+6) Run the [Room Setup](../wiki/Setting-up-tracking).
