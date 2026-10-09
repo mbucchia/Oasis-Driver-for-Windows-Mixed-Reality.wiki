@@ -95,6 +95,6 @@ You will need to install [SteamVR](https://store.steampowered.com/app/250820/Ste
 
 2) If your headset does not have a built-in Bluetooth receiver, pair your motion controllers with your OS. If you don't have motion controllers, you can skip this step.
 
-3) If your headset has a built-in Bluetooth receiver, run the pairing tool. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
+3) If your headset has a built-in Bluetooth receiver, run the pairing tool. In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch. Select "Launch to pair motion controllers on Samsung Odyssey+, HP Reverb and HP Reverb G2" and press Play. It works similarly to the controller part of the [unlock on Windows](../wiki/Pairing-Motion-Controllers). If you don't have motion controllers, you can skip this step.
 
 4) Run the [Room Setup](../wiki/Setting-up-tracking).
