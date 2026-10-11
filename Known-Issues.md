@@ -94,6 +94,18 @@ Cannot select 60Hz mode in the _SteamVR Settings_, only 90Hz mode is available.
 
 None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
 
+# Nvidia GPU
+
+## [Linux] Cannot use 90Hz mode
+
+<u>**Problem**</u>
+
+Cannot select 90Hz mode in the _SteamVR Settings_, only 60Hz mode is available.
+
+<u>**Solution**</u>
+
+This is an Nvidia driver issue. See https://vronlinux.org/docs/hardware/wmr/#reverb-g2-on-nvidia for a patch.
+
 # Image distortion
 
 ## Visual artifacts/blocks [_HP Reverb G2 only_]
