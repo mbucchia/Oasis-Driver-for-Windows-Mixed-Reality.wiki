@@ -72,7 +72,8 @@ There are a lot of variations on Linux, and I am not going to document them all.
 
 - Ubuntu 24.04 + X11 + AMD GPU + HP Reverb G2
 - Ubuntu 24.04 + X11 + Nvidia GPU + Samsung Odyssey+
-- SteamOS + X11 + Acer AH101 / Samsung Odyssey+
+- (Steam Deck) SteamOS + X11 + Acer AH101 / Samsung Odyssey+
+- (Steam Machine) SteamOS + X11 + Acer AH101 / Samsung Odyssey+
 
 I had no success with Wayland, but other users did. Common issues are outdated Mesa drivers.
 
