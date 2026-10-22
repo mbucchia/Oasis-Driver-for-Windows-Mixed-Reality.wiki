@@ -26,7 +26,7 @@ If you are here, then you are most likely looking for one of the following thing
 
 **Oasis:** Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation. Thanks!
 
-**Linux support** developed with [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition). Credits to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) and [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium), please seek their respective GitHub sponsors/Patreon to make a donation!
+**Linux support** developed with [Ignition](https://github.com/BnuuySolutions/Ignition). Credits to [Bnuuy Solutions](https://bnuuy.solutions/) and [Supremium](https://github.com/RealSupremium) please seek their respective GitHub sponsors/Patreon to make a donation!
 
 # Quickstart for Windows
 
@@ -106,4 +106,4 @@ I was able to use Oasis on a Steam Machine, with the following caveats:
 
 ## Special Thanks
 
-Credit for Linux support goes to [Bnuuy Solutions](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fbnuuy.solutions%2F) for developing the [Ignition](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FBnuuySolutions%2FIgnition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fgithub.com%2FRealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis!
+Credit for Linux support goes to [Bnuuy Solutions](https://bnuuy.solutions/) for developing the [Ignition](https://github.com/BnuuySolution/Ignition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://github.com/RealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis!
