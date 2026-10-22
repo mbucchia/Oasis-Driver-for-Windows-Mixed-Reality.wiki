@@ -106,4 +106,4 @@ I was able to use Oasis on a Steam Machine, with the following caveats:
 
 ## Special Thanks
 
-Credit for Linux support goes to [Bnuuy Solutions](https://bnuuy.solutions/) for developing the [Ignition](https://github.com/BnuuySolution/Ignition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://github.com/RealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis!
+Credit for Linux support goes to [Bnuuy Solutions](https://bnuuy.solutions/) for developing the [Ignition](https://github.com/BnuuySolutions/Ignition) project to run SteamVR Windows drivers on Linux and to [Supremium](https://github.com/RealSupremium) for writing missing USB support in Wine as well as bring-up support for Oasis!
