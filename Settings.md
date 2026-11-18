@@ -6,7 +6,11 @@ Settings are available through the SteamVR Settings menu, under the Windows Mixe
 
 ## Clear Environment Data
 
-This option can be used to reset the spatial tracking data, similar to the option with the same name under the original Windows Mixed Reality implementation. This option shall be used when experiencing issues with tracking or when making significant alterations to the room environment (eg: changing orientation of the desk, moving furnitures). **This option requires restarting SteamVR.**
+This option can be used to reset the spatial tracking data (how the tracking "learns" your room), similar to the option with the same name under the original Windows Mixed Reality implementation. This option shall be used when experiencing issues with tracking or when making significant alterations to the room environment (eg: changing orientation of the desk, moving furnitures). **This option requires restarting SteamVR and performing the [Room Setup](../wiki/Setting-up-tracking) immediately after.**
+
+## Reset Room Anchors
+
+This option can be used to reset the initial room position without losing spatial tracking data. This option shall be used when experiencing issues with the SteamVR chaperone (eg: position not remembered between launch of SteamVR). **This option requires to perform the [Room Setup](../wiki/Setting-up-tracking) immediately after.**
 
 ## Turn Off Controllers on Exit
 
