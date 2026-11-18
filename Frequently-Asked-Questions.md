@@ -42,7 +42,6 @@ With AMD Adrenalin 25.9.2 or 25.11.1 or newer, and when using exclusively Window
 
 - Some headsets do not work because of an [issue inside the AMD driver](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.reddit.com%2Fr%2FAmd%2Fcomments%2F1nk9qgo%2Fcomment%2Fnfb2o2j%2F). It's not possible to predict which headsets have issues.
 - 60Hz mode is not available because the AMD driver does not advertise it.
-- Note that some drivers bear the version number "25.10", which appear to be more recent than 25.9.2, however they are not. In case of doubt, use 25.11.1 or newer.
 
 ### <u>Does it work with Intel graphics cards?</u>
 
@@ -68,10 +67,11 @@ No.
 - Running OpenVR and OpenXR applications.
 - All SteamVR base features: overriding resolution, remapping controller buttons, motion smoothing, SteamVR overlay apps...
 - Color gain/brightness settings.
+- Chromatic Aberration Correction settings.
 - FOV Tangents (this option allows you to reduce FOV in order to gain performance).
 - IPD slider (_Samsung Odyssey and HP Reverb G2 only_) (this is the physical slider that lets you adjust the position of the lenses).
+- Full Room View passthrough.
 - Eye Tracking (_HP Reverb G2 Omnicept only_).
-- Basic monoscopic camera passthrough (Room view passthrough is also being worked on).
 
 ### <u>What is not supported (compared to the original Windows Mixed Reality product)?</u>
 
