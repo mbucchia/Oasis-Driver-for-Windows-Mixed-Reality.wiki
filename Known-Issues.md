@@ -123,7 +123,7 @@ The view in the headset is too high or too low, not matching my actual height.
 
 <u>**Solution**</u>
 
-Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_ (this part is critical, as it forces the driver to acquire a valid room anchor). Now perform the [Room Setup](../wiki/Setting-up-tracking) procedure. When asked to calibrate height, lay the headset flat on the floor, enter 0cm/0in height, and press _Calibrate_.
+Retry the [Room Setup](../wiki/Setting-up-tracking) procedure. When asked to calibrate height, lay the headset flat on the floor, enter 0cm/0in height, and press _Calibrate_.
 
 ## Headset is occasionally "teleported"
 
@@ -131,23 +131,19 @@ Look around the room for a minute, then face the front of your playspace. Open t
 
 Initial position in the room is lost between restarts of SteamVR. Position in the room "jumps" around when looking in certain directions.
 
-<u>**Workaround**</u>
-
-Look around the room for a minute, then face the front of your playspace. Open the _SteamVR Dashboard_ and perform a _Recenter_ (this part is critical, as it forces the driver to acquire a valid room anchor). Now perform the [Room Setup](../wiki/Setting-up-tracking) procedure.
-
 <u>**Solution**</u>
 
-Under investigation. This issue is caused by the lack of redundancy when tracking "room anchors". The developer wishes to implement a network of redundant anchors to reduce the frequency of this issue.
+Go to the [[Settings]] and toggle _Reset Room Anchors_ to _Reset now_. Then perform the [Room Setup](../wiki/Setting-up-tracking) procedure. 
 
 ## Headset view is tilted sideways
 
 <u>**Problem**</u>
 
-The view in the headset is not level (parallel to the horizon), but instead tilted left or right.
+The view in the headset is not level (parallel to the horizon) and instead tilted left or right.
 
 <u>**Solution**</u>
 
-This happens sometimes at first run when the tracking doesn't do a good job at learning your room. This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the [Room Setup](../wiki/Setting-up-tracking). Make sure to look around the room for a minute or two before entering the Room Setup.
+This can be solved by [clearing the environment data](../wiki/Troubleshooting-Guide#clearing-environment-data) then re-running the [Room Setup](../wiki/Setting-up-tracking). Make sure to look around the room for a minute or two before entering the Room Setup.
 
 # Controllers
 
