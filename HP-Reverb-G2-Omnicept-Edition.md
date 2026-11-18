@@ -6,8 +6,11 @@ From the _HP Omnicept Tray_, open the "Settings" page, and under "General" -> "O
 
 ![image](https://github.com/user-attachments/assets/02df1857-108c-4ec5-818d-b0afecd17a5c)
 
-Finally, run the "HP Omnicept Eye Tracking Calibration" from the _Start Menu_.
+Now perform the eye tracking calibration. In the Steam Library, locate the "Oasis Driver for Windows Mixed Reality" application, and press Launch. Select "Launch eye tracking calibration for HP Reverb G2 Omnicept Edition" and press Play.
 
-![image](https://github.com/user-attachments/assets/41b8dafe-f801-4ea5-bc3b-8ded0a4ee0b1)
+![image](https://github.com/user-attachments/assets/6faa1e78-24d1-4ed8-b61a-6d4f71044527)
 
-Ensure that "Use Eye Tracking" is set to Yes in the [[Settings]].
+> [!WARNING]
+> Do not use "HP Omnicept Eye Tracking Calibration" from the _Start Menu_. Use the special launch option described above.
+
+Finally, ensure that "Use Eye Tracking" is set to Yes in the [[Settings]].
