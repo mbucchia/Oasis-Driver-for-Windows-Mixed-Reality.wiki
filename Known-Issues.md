@@ -16,32 +16,6 @@ This can be solved by [clearing the environment data](../wiki/Troubleshooting-Gu
 
 No further work planned. Detecting the corruption does not seem possible and preemptively deleting the environment data is detrimental to quality of tracking.
 
-## [Linux] Does not load - fail with "Failed to start compositor: VRInitError_Compositor_CannotDRMLeaseDisplay"
-
-<u>**Workaround**</u>
-
-Switch to X11 seems to work reliably.
-
-<u>**Solution**</u>
-
-There appears to be versions of Mesa that are not compatible with how SteamVR interoperates with Wayland. Update your Mesa driver.
-
-Under investigation.
-
-## [Linux] Does not load - fail with "Failed to start compositor: VRInitError_Compositor_FailedToCreateMailbox"
-
-<u>**Problem**</u>
-
-On a minority number of units, due to specific factory calibrations, lines or triangles are visible in the middle of the display or near the edges of the display.
-
-<u>**Workaround**</u>
-
-This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced settings_, then _Windows Mixed Reality_ -> [_Use Hidden Area Mesh_](../wiki/Settings#use-hidden-area-mesh) -> _Off_.
-
-<u>**Solution**</u>
-
-Under investigation.
-
 # AMD GPUs
 
 ## GPU is too old
@@ -94,18 +68,6 @@ Cannot select 60Hz mode in the _SteamVR Settings_, only 90Hz mode is available.
 
 None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
 
-# Nvidia GPU
-
-## [Linux] Cannot use 90Hz mode
-
-<u>**Problem**</u>
-
-Cannot select 90Hz mode in the _SteamVR Settings_, only 60Hz mode is available.
-
-<u>**Solution**</u>
-
-This is an Nvidia driver issue. See https://vronlinux.org/docs/hardware/wmr/#reverb-g2-on-nvidia for a patch.
-
 # Image distortion
 
 ## Visual artifacts/blocks [_HP Reverb G2 only_]
@@ -123,22 +85,6 @@ This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced
 Under investigation. This issue is the result of the advanced distortion profile used on Reverb G2, where the distortion function does not diverge to infinity, but rather behave randomly outside of the distortion area. Such function is incompatible with the distortion model used by SteamVR. A workaround is already in place in the driver, reducing the likelihood of this issue, but not eliminating it.
 
 # Video
-
-## Starting SteamVR in 60Hz mode causes a crash
-
-<u>**Problem**</u>
-
-StreamVR crashes at startup or fails to initialize the display when 60Hz mode is selected.
-
-<u>**Workaround**</u>
-
-Switch the refresh rate in _SteamVR Settings_ -> _General_ to 90Hz for SteamVR to start, then the refresh rate can be changed (without a restart) to 60Hz.
-
-If the setting is not accessible from _SteamVR Settings_, try manually unsetting it: close SteamVR entirely, then edit file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`. Look for a line `"preferredRefreshRate" : 60,`, and delete this line.
-
-<u>**Solution**</u>
-
-None. The developer cannot reproduce the issue but hopes to be able to dedicate some time to troubleshoot it in the future.
 
 ## Tearing at the middle/bottom of the screen
 
@@ -241,18 +187,26 @@ Try using community bindings through the _SteamVR Settings_ -> _Controllers_ con
 
 Under investigation. Some games (like Resonite) could receive better compatibility if Oasis "looked" more like the previous Windows Mixed Reality for SteamVR driver.
 
-# Eye tracking
+# Linux
 
-## Calibration cannot be completed [_HP Reverb G2 Omnicept only_]
-
-<u>**Problem**</u>
-
-The HP eye tracking calibration application does not enter VR properly, making it impossible to complete the eye tracking calibration procedure.
+## Does not load - fail with "Failed to start compositor: VRInitError_Compositor_CannotDRMLeaseDisplay"
 
 <u>**Workaround**</u>
 
-Eye tracking is still functional in uncalibrated mode. This is sufficient for usage like foveated rendering.
+Switch to X11 seems to work reliably.
 
 <u>**Solution**</u>
 
-None. When time allows, the developer hopes to create a way for the calibration application to enter VR properly.
+There appears to be versions of Mesa that are not compatible with how SteamVR interoperates with Wayland. Update your Mesa driver.
+
+Under investigation.
+
+## Cannot use 90Hz mode
+
+<u>**Problem**</u>
+
+Cannot select 90Hz mode in the _SteamVR Settings_, only 60Hz mode is available.
+
+<u>**Solution**</u>
+
+This is an Nvidia driver issue. See https://vronlinux.org/docs/hardware/wmr/#reverb-g2-on-nvidia for a patch.
