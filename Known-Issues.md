@@ -58,16 +58,6 @@ The unlock procedure completes on my system with an AMD GPU, however SteamVR fai
 
 The AMD driver will only enable support for Oasis on Windows 11 24H2 and above. This is because AMD does not want to break compatibility with the Mixed Reality Portal on older versions of Windows. You have no choice but to update to Windows 11 24H2 or above.
 
-## Cannot use 60Hz mode
-
-<u>**Problem**</u>
-
-Cannot select 60Hz mode in the _SteamVR Settings_, only 90Hz mode is available.
-
-<u>**Solution**</u>
-
-None. This issue has been reported to AMD and cannot be fixed by Oasis alone.
-
 # Image distortion
 
 ## Visual artifacts/blocks [_HP Reverb G2 only_]
@@ -85,21 +75,6 @@ This issue can be worked around by toggling _SteamVR Settings_ -> _Show advanced
 Under investigation. This issue is the result of the advanced distortion profile used on Reverb G2, where the distortion function does not diverge to infinity, but rather behave randomly outside of the distortion area. Such function is incompatible with the distortion model used by SteamVR. A workaround is already in place in the driver, reducing the likelihood of this issue, but not eliminating it.
 
 # Video
-
-## Tearing at the middle/bottom of the screen
-
-<u>**Problem**</u>
-
-There is a visible tear of the screen, where one part of the screen seems to "lag" behind. It is unclear if this issue is unit specific (your headset) or machine specific (GPU, driver, etc...).
-
-<u>**Workaround**</u>
-
-- Reverting to NVidia driver 546.65 resolves this issue.
-- Alternatively, switch the refresh rate to 60Hz in _SteamVR Settings_ -> _General_.
-
-<u>**Solution**</u>
-
-None. The developer cannot reproduce the issue but hopes to be able to dedicate some time to troubleshoot it in the future.
 
 ## Hybrid GPU / Laptops
 
